@@ -1,0 +1,104 @@
+[
+  {
+    "mode": "off",
+    "run": 1,
+    "first_any_s": 0.29115655180066824,
+    "first_visible_s": 0.29115959675982594,
+    "wall_s": 9.186994392890483,
+    "usage": {
+      "completion_tokens": 450,
+      "prompt_tokens": 37,
+      "total_tokens": 487,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer_chars": 2039
+  },
+  {
+    "mode": "off",
+    "run": 2,
+    "first_any_s": 0.19717663992196321,
+    "first_visible_s": 0.1971789449453354,
+    "wall_s": 8.931526154279709,
+    "usage": {
+      "completion_tokens": 450,
+      "prompt_tokens": 37,
+      "total_tokens": 487,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer_chars": 2039
+  },
+  {
+    "mode": "off",
+    "run": 3,
+    "first_any_s": 0.19826792599633336,
+    "first_visible_s": 0.1982695092447102,
+    "wall_s": 8.931889966130257,
+    "usage": {
+      "completion_tokens": 450,
+      "prompt_tokens": 37,
+      "total_tokens": 487,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer_chars": 2039
+  },
+  {
+    "mode": "on",
+    "run": 1,
+    "first_any_s": 0.19719792902469635,
+    "first_visible_s": 2.394126482307911,
+    "wall_s": 9.104500671382993,
+    "usage": {
+      "completion_tokens": 512,
+      "prompt_tokens": 35,
+      "total_tokens": 547,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "length",
+    "answer_chars": 1823
+  },
+  {
+    "mode": "on",
+    "run": 2,
+    "first_any_s": 0.19822602905333042,
+    "first_visible_s": 2.3906898028217256,
+    "wall_s": 9.149447628762573,
+    "usage": {
+      "completion_tokens": 512,
+      "prompt_tokens": 35,
+      "total_tokens": 547,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "length",
+    "answer_chars": 1823
+  },
+  {
+    "mode": "on",
+    "run": 3,
+    "first_any_s": 0.19560627872124314,
+    "first_visible_s": 2.389216881711036,
+    "wall_s": 9.149140120018274,
+    "usage": {
+      "completion_tokens": 512,
+      "prompt_tokens": 35,
+      "total_tokens": 547,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish": "length",
+    "answer_chars": 1823
+  }
+]

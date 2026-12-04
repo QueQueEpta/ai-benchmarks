@@ -1,0 +1,110 @@
+[
+  {
+    "mode": "off",
+    "run": 1,
+    "first_any_s": 0.1582341161556542,
+    "first_visible_s": 0.158236940857023,
+    "wall_s": 5.8405144340358675,
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 377,
+      "total_tokens": 415,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer_chars": 1566
+  },
+  {
+    "mode": "off",
+    "run": 2,
+    "first_any_s": 0.12078569317236543,
+    "first_visible_s": 0.12078685592859983,
+    "wall_s": 5.672152337152511,
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 377,
+      "total_tokens": 415,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer_chars": 1566
+  },
+  {
+    "mode": "off",
+    "run": 3,
+    "first_any_s": 0.12227616598829627,
+    "first_visible_s": 0.12227828009054065,
+    "wall_s": 5.6723946440033615,
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 377,
+      "total_tokens": 415,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finish": "stop",
+    "answer_chars": 1566
+  },
+  {
+    "mode": "on",
+    "run": 1,
+    "first_any_s": 0.1830140659585595,
+    "first_visible_s": 0.853553129825741,
+    "wall_s": 5.354648891836405,
+    "usage": {
+      "prompt_tokens": 78,
+      "completion_tokens": 328,
+      "total_tokens": 406,
+      "completion_tokens_details": {
+        "reasoning_tokens": 26,
+        "reasoning_closed_at": 1,
+        "reasoning_closed_by": "answer_room"
+      }
+    },
+    "finish": "stop",
+    "answer_chars": 1176
+  },
+  {
+    "mode": "on",
+    "run": 2,
+    "first_any_s": 0.1733544496819377,
+    "first_visible_s": 0.8404305865988135,
+    "wall_s": 5.257964673917741,
+    "usage": {
+      "prompt_tokens": 78,
+      "completion_tokens": 328,
+      "total_tokens": 406,
+      "completion_tokens_details": {
+        "reasoning_tokens": 26,
+        "reasoning_closed_at": 1,
+        "reasoning_closed_by": "answer_room"
+      }
+    },
+    "finish": "stop",
+    "answer_chars": 1176
+  },
+  {
+    "mode": "on",
+    "run": 3,
+    "first_any_s": 0.17260767007246614,
+    "first_visible_s": 0.8400678671896458,
+    "wall_s": 5.260071326047182,
+    "usage": {
+      "prompt_tokens": 78,
+      "completion_tokens": 328,
+      "total_tokens": 406,
+      "completion_tokens_details": {
+        "reasoning_tokens": 26,
+        "reasoning_closed_at": 1,
+        "reasoning_closed_by": "answer_room"
+      }
+    },
+    "finish": "stop",
+    "answer_chars": 1176
+  }
+]
