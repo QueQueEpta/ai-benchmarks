@@ -1,0 +1,165 @@
+"""Export the benchmark as a six-card, 1080 × 1350 Telegram album."""
+import json
+from statistics import median
+
+from make_charts import COLORS, NAMES, ROOT, label, plt, read
+from matplotlib.patches import FancyBboxPatch
+
+OUT = ROOT / "telegram"
+BG = "#111A2B"
+PANEL = "#1A2640"
+RULE = "#33425E"
+WHITE = "#F5F7FF"
+MUTED = "#BFCBE0"
+ACCENT = COLORS["qwen"]
+
+
+def words(fig, x, y, value, size, color=WHITE, weight="normal", align="left"):
+    fig.text(x, y, value, fontsize=size, color=color, weight=weight, ha=align, va="top",
+             linespacing=1.05)
+
+
+def block(fig, x, y, width, height, color=PANEL):
+    radius = min(width / 2, height / 2, .018)
+    fig.add_artist(FancyBboxPatch((x, y), width, height, transform=fig.transFigure,
+                                boxstyle=f"round,pad=0,rounding_size={radius}",
+                                facecolor=color, edgecolor="none", zorder=0))
+
+
+def card(number, title, subtitle, note):
+    fig = plt.figure(figsize=(7.2, 9), facecolor=BG)
+    words(fig, .075, .948, "QUEQUEEPTA   /   AI BENCHMARKS", 12, ACCENT, "bold")
+    words(fig, .925, .948, f"0{number} / 06", 11, MUTED, align="right")
+    words(fig, .075, .887, title, 35, weight="bold")
+    words(fig, .075, .756, subtitle, 15, MUTED)
+    block(fig, .075, .122, .85, .0025, RULE)
+    words(fig, .075, .103, note, 12, MUTED)
+    return fig
+
+
+def save(fig, filename):
+    fig.savefig(OUT / filename, dpi=150, facecolor=BG)
+    plt.close(fig)
+
+
+def cover():
+    fig = card(1, "Три модели.\nОдин сервер.", "Какую связку оставить для длинных\nзадач и инструментов в Hermes?",
+               "Сервер для ИИ-инференса FEVM FAEX1\nAMD Ryzen AI Max+ 395 · Radeon 8060S · 128 ГБ")
+    for i, (key, engine) in enumerate(zip(NAMES, ("Halogen", "llama.cpp", "llama.cpp"))):
+        y = .566 - i*.092
+        block(fig, .075, y, .85, .073)
+        words(fig, .105, y+.052, NAMES[key], 20, COLORS[key], "bold")
+        words(fig, .902, y+.049, engine, 13, MUTED, align="right")
+    words(fig, .075, .326, "15,8 с", 57, ACCENT, "bold")
+    words(fig, .079, .228, "Qwen3.8 на входе около 30 тыс. токенов.\nЭто самая быстрая связка в этом тесте.", 15)
+    save(fig, "01-cover.png")
+
+
+def long_latency():
+    fig = card(2, "Длинный вход", "Сколько прошло до полного ответа\nна одном и том же тексте?",
+               "Около 30 тыс. входных токенов · по 3 прогона\niGPU · MTP включён · рассуждения выключены")
+    for i, key in enumerate(NAMES):
+        rows = [r for r in read(f"{key}_long") if r["units"] == 2048 and r["mode"] == "off"]
+        seconds = median(r["wall_s"] for r in rows)
+        tokens = rows[0]["usage"]["prompt_tokens"]
+        y = .626 - i*.145
+        words(fig, .075, y, NAMES[key], 20, COLORS[key], "bold")
+        words(fig, .925, y+.006, label(seconds) + " с", 26, weight="bold", align="right")
+        block(fig, .075, y-.077, .85, .023, PANEL)
+        block(fig, .075, y-.077, .85*seconds/65, .023, COLORS[key])
+        words(fig, .075, y-.092, f"{tokens:,}".replace(",", " ") + " входных токенов", 12, MUTED)
+    save(fig, "02-long-input.png")
+
+
+def repair():
+    fig = card(3, "Код через Hermes", "Агент правил функцию, затем я повторно\nзапустил тесты на итоговом файле.",
+               "По 3 прогона с рассуждениями и без.\nИсходные тесты во всех прогонах сохранились.")
+    independent = read("extra_repair_independent")
+    for i, key in enumerate(NAMES):
+        rows = [r for r in read(f"{key}_agents_extra") if r["case"] == "repair"]
+        passed = sum(r["exit"] == 0 for mode in ("none", "medium")
+                     for r in independent[f"{key}_{mode}"])
+        completed = sum(r["exit"] == 0 for r in rows)
+        y = .537 - i*.128
+        block(fig, .075, y, .85, .103)
+        words(fig, .107, y+.074, NAMES[key], 19, COLORS[key], "bold")
+        words(fig, .107, y+.035, f"Hermes завершился с кодом 0: {completed}/6", 12, MUTED)
+        words(fig, .895, y+.087, f"{passed}/6", 32, weight="bold", align="right")
+    words(fig, .075, .228, "Справа — сколько раз прошли тесты.\nКод завершения агента показан отдельно.", 14, MUTED)
+    save(fig, "03-hermes-code.png")
+
+
+def format_success(row):
+    expected = {"arithmetic": "751", "reasoning": "3"}
+    answer = row["answer"].strip()
+    if row["case"] in expected:
+        return answer == expected[row["case"]]
+    try:
+        return json.loads(answer) == {"result": 17}
+    except ValueError:
+        return False
+
+
+def answer_format():
+    fig = card(4, "Ответ по формату", "Засчитывал правильное число или JSON\nтолько в том формате, который просил.",
+               "Арифметика, логика и JSON · 3 повтора.\nДевять ответов в ячейке, три разных задания.")
+    words(fig, .591, .629, "Без рассужд.", 13, MUTED, align="right")
+    words(fig, .895, .629, "С рассужд.", 13, MUTED, align="right")
+    for i, key in enumerate(NAMES):
+        rows = read(f"{key}_modes")
+        y = .512 - i*.108
+        block(fig, .075, y, .85, .087)
+        words(fig, .105, y+.059, NAMES[key], 18, COLORS[key], "bold")
+        for x, mode in ((.591, "off"), (.895, "on")):
+            results = [r for r in rows if r["mode"] == mode]
+            count = sum(format_success(r) for r in results)
+            words(fig, x, y+.064, f"{count}/{len(results)}", 23,
+                  WHITE if count == len(results) else "#FFCC80", "bold", "right")
+    words(fig, .075, .216, "У Qwen4 часть верных значений шла\nс Markdown или лишним текстом.", 14, MUTED)
+    save(fig, "04-answer-format.png")
+
+
+def first_visible():
+    fig = card(5, "Когда виден текст?", "От отправки запроса до первого\nвидимого фрагмента ответа, секунды.",
+               "Короткий запрос на развёрнутый ответ.\nПо 3 повтора. Рассуждения могли идти в потоке раньше.")
+    words(fig, .591, .629, "Без рассужд.", 13, MUTED, align="right")
+    words(fig, .895, .629, "С рассужд.", 13, MUTED, align="right")
+    for i, key in enumerate(NAMES):
+        rows = read("qwen4_stream_mtp_on" if key == "qwen4" else f"{key}_stream")
+        y = .512 - i*.108
+        block(fig, .075, y, .85, .087)
+        words(fig, .105, y+.059, NAMES[key], 18, COLORS[key], "bold")
+        for x, mode in ((.591, "off"), (.895, "on")):
+            seconds = median(r["first_visible_s"] for r in rows if r["mode"] == mode)
+            words(fig, x, y+.064, f"{seconds:.2f} с".replace(".", ","), 21, WHITE, "bold", "right")
+    words(fig, .075, .216, "Это задержка до начала ответа,\nполная генерация занимала дольше.", 14, MUTED)
+    save(fig, "05-first-visible.png")
+
+
+def mtp():
+    fig = card(6, "MTP на Qwen4", "Один запрос. Одинаковый лимит.\nСравнил время до конца потока.",
+               "512 выходных токенов · iGPU · по 3 прогона\nВ каждом режиме поток остановился по лимиту.")
+    before, after = read("qwen4_stream_mtp_off"), read("qwen4_stream_mtp_on")
+    for i, (mode, caption) in enumerate((("off", "Без рассуждений"), ("on", "С рассуждениями"))):
+        seconds_before, seconds_after = (
+            median(r["wall_s"] for r in rows if r["mode"] == mode) for rows in (before, after)
+        )
+        y = .471 - i*.157
+        block(fig, .075, y, .85, .132)
+        words(fig, .107, y+.106, caption, 14, MUTED)
+        words(fig, .107, y+.074, f"{label(seconds_before)} → {label(seconds_after)} с", 27, weight="bold")
+        change = (1-seconds_after/seconds_before)*100
+        words(fig, .893, y+.067, f"−{change:.0f}%", 22, COLORS["qwen4"], "bold", "right")
+    words(fig, .075, .229, "Меньше времени на 10–12%\nв этом конкретном тесте.", 16, MUTED)
+    save(fig, "06-qwen4-mtp.png")
+
+
+if __name__ == "__main__":
+    plt.rcParams.update({"font.family": "DejaVu Sans"})
+    OUT.mkdir(exist_ok=True)
+    cover()
+    long_latency()
+    repair()
+    answer_format()
+    first_visible()
+    mtp()
