@@ -25,7 +25,7 @@ def read(name):
 
 def frame(title, subtitle, note):
     fig = plt.figure(figsize=(10.8, 6.4), facecolor=BACKGROUND)
-    fig.text(.075, .924, "QUEQUEEPTA  /  LOCAL AI BENCHMARKS", color="#A99AFF",
+    fig.text(.075, .924, "@pleasurequant  /  LOCAL AI BENCHMARKS", color="#A99AFF",
              fontsize=10, weight="bold")
     fig.text(.075, .83, title, color=INK, fontsize=28, weight="bold")
     fig.text(.075, .773, subtitle, color=MUTED, fontsize=13)

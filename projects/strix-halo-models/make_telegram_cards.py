@@ -30,9 +30,10 @@ def block(fig, x, y, width, height, color=PANEL):
 
 def card(number, title, subtitle, note):
     fig = plt.figure(figsize=(7.2, 9), facecolor=BG)
-    words(fig, .075, .948, "QUEQUEEPTA   /   AI BENCHMARKS", 12, ACCENT, "bold")
-    words(fig, .925, .948, f"{number:02d} / {ALBUM_SIZE:02d}", 11, MUTED, align="right")
-    words(fig, .075, .887, title, 35, weight="bold")
+    words(fig, .075, .948, "@pleasurequant   /   AI BENCHMARKS", 12, ACCENT, "bold")
+    if number is not None:
+        words(fig, .925, .948, f"{number:02d} / {ALBUM_SIZE:02d}", 11, MUTED, align="right")
+    words(fig, .075, .887, title, 30 if number is None else 35, weight="bold")
     words(fig, .075, .756, subtitle, 15, MUTED)
     block(fig, .075, .122, .85, .0025, RULE)
     words(fig, .075, .103, note, 12, MUTED)
@@ -156,9 +157,11 @@ def mtp():
     save(fig, "06-qwen4-mtp.png")
 
 
-def model_summary():
+def model_summary(standalone=False):
     fig = card(
-        7, "Вес, квант, скорость", "Три модели на AMD Strix Halo",
+        None if standalone else 7,
+        "Три модели для Hermes" if standalone else "Вес, квант, скорость",
+        "AMD Strix Halo · Radeon 8060S · MTP включён" if standalone else "Три модели на AMD Strix Halo",
         "Текстовые файлы с MTP и n-gram, без vision.\n"
         "Вход ≈30 тыс. токенов, выход — короткий поток.\n"
         "Медианы 3 прогонов без рассуждений.",
@@ -199,6 +202,12 @@ def model_summary():
             number = f"{value:,.{decimals}f}".replace(",", " ").replace(".", ",")
             words(fig, x, y+.064, number, 23, PLACE_COLORS[ordered.index(value)], "bold", "center")
 
+    if standalone:
+        words(fig, .075, .197, "Для длинных задач в Hermes выбираю Qwen3.8.", 14, WHITE, "bold")
+        words(fig, .075, .158, "GigaChat4 компактнее всех и вторая по скорости выдачи.", 12, MUTED)
+        save(fig, "../telegram-highlights.png")
+        return
+
     for x, color, caption in zip((.083, .376, .669), PLACE_COLORS,
                                  ("1-е место", "2-е место", "3-е место"), strict=True):
         block(fig, x, .159, .021, .0165, color)
@@ -216,3 +225,4 @@ if __name__ == "__main__":
     first_visible()
     mtp()
     model_summary()
+    model_summary(standalone=True)
