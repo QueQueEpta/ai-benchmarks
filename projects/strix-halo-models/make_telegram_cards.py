@@ -1,4 +1,4 @@
-"""Export the benchmark as a six-card, 1080 × 1350 Telegram album."""
+"""Export the benchmark as a seven-card, 1080 × 1350 Telegram album."""
 import json
 from statistics import median
 
@@ -12,6 +12,8 @@ RULE = "#33425E"
 WHITE = "#F5F7FF"
 MUTED = "#BFCBE0"
 ACCENT = COLORS["qwen"]
+ALBUM_SIZE = 7
+PLACE_COLORS = ("#62E6A7", "#FFDA73", "#FF8490")
 
 
 def words(fig, x, y, value, size, color=WHITE, weight="normal", align="left"):
@@ -29,7 +31,7 @@ def block(fig, x, y, width, height, color=PANEL):
 def card(number, title, subtitle, note):
     fig = plt.figure(figsize=(7.2, 9), facecolor=BG)
     words(fig, .075, .948, "QUEQUEEPTA   /   AI BENCHMARKS", 12, ACCENT, "bold")
-    words(fig, .925, .948, f"0{number} / 06", 11, MUTED, align="right")
+    words(fig, .925, .948, f"{number:02d} / {ALBUM_SIZE:02d}", 11, MUTED, align="right")
     words(fig, .075, .887, title, 35, weight="bold")
     words(fig, .075, .756, subtitle, 15, MUTED)
     block(fig, .075, .122, .85, .0025, RULE)
@@ -154,6 +156,56 @@ def mtp():
     save(fig, "06-qwen4-mtp.png")
 
 
+def model_summary():
+    fig = card(
+        7, "Вес, квант, скорость", "Три модели на AMD Strix Halo",
+        "Текстовые файлы с MTP и n-gram, без vision.\n"
+        "Вход ≈30 тыс. токенов, выход — короткий поток.\n"
+        "Медианы 3 прогонов без рассуждений.",
+    )
+    columns = (.400, .615, .821)
+    variants = ("Flash-Next", "35B-A3B", "37B-A4B")
+    quants = ("4 бит · HGN\nсмеш. точность", "UD-Q4_K_XL\nGGUF", "Q4_K_M\nGGUF")
+    disk_gb = (139.94, 38.25, 23.64)
+    prefill, output = [], []
+    for key, x, variant in zip(NAMES, columns, variants, strict=True):
+        words(fig, x, .675, NAMES[key], 17, COLORS[key], "bold", "center")
+        words(fig, x, .636, variant, 12, MUTED, align="center")
+        prefill.append(median(
+            r["timings"]["prompt_per_second"] for r in read(f"{key}_long")
+            if r["units"] == 2048 and r["mode"] == "off"
+        ))
+        stream_name = "qwen4_stream_mtp_on" if key == "qwen4" else f"{key}_stream"
+        output.append(median(
+            (r["usage"]["completion_tokens"] - 1) / (r["wall_s"] - r["first_any_s"])
+            for r in read(stream_name) if r["mode"] == "off"
+        ))
+
+    rows = (
+        ("На диске ↓\nГБ", disk_gb, .507, 2, False),
+        ("Квант\nвесов", quants, .410, None, False),
+        ("Вход ↑\nток/с", prefill, .313, 1, True),
+        ("Выход ↑\nток/с", output, .216, 1, True),
+    )
+    for caption, values, y, decimals, descending in rows:
+        block(fig, .075, y, .85, .082)
+        words(fig, .097, y+.061, caption, 13, MUTED, "bold")
+        if decimals is None:
+            for x, value in zip(columns, values, strict=True):
+                words(fig, x, y+.063, value, 12, WHITE, "bold", "center")
+            continue
+        ordered = sorted(values, reverse=descending)
+        for x, value in zip(columns, values, strict=True):
+            number = f"{value:,.{decimals}f}".replace(",", " ").replace(".", ",")
+            words(fig, x, y+.064, number, 23, PLACE_COLORS[ordered.index(value)], "bold", "center")
+
+    for x, color, caption in zip((.083, .376, .669), PLACE_COLORS,
+                                 ("1-е место", "2-е место", "3-е место"), strict=True):
+        block(fig, x, .159, .021, .0165, color)
+        words(fig, x+.032, .177, caption, 13, MUTED)
+    save(fig, "07-model-summary.png")
+
+
 if __name__ == "__main__":
     plt.rcParams.update({"font.family": "DejaVu Sans"})
     OUT.mkdir(exist_ok=True)
@@ -163,3 +215,4 @@ if __name__ == "__main__":
     answer_format()
     first_visible()
     mtp()
+    model_summary()
