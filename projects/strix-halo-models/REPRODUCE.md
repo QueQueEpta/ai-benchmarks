@@ -30,3 +30,5 @@ python kitani_comparison.py
 ```
 
 Для серии Kitani на Gufo повторите те же шесть заданий Hermes и серии API. При выключенных рассуждениях задайте в Chat Completions `reasoning_effort: "none"` и `chat_template_kwargs.enable_thinking: false`, при включённых — `"medium"` и `true`. В обеих сериях передайте `cache_prompt: false`. Серверные параметры и данные серий приведены в [дополнении про Kitani](KITANI.md).
+
+Для сравнения MTP повторите серию на тех же весах и образе Gufo с `--speculative mtp` и `--speculative off`. Проверьте `speculative` в ответе `/slots` для всех слотов. Для короткого потокового запроса фиксируйте число выходных токенов, время до первого фрагмента и время до конца ответа. Для задач Hermes повторно запустите исходные тесты на сохранённых правках.

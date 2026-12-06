@@ -40,6 +40,33 @@ def strict_answer(row):
         return False
 
 
+def metrics_for(data, repair):
+    metrics = {}
+    for mode, api_mode in (("none", "off"), ("medium", "on")):
+        long = [r for r in data["long"] if r["mode"] == api_mode and r["units"] == 2048]
+        stream = [r for r in data["stream"] if r["mode"] == api_mode]
+        agents = {suite: [r for r in data[f"agents_{suite}"] if r["mode"] == mode] for suite in ("clean", "extra")}
+        times = {
+            name: median(r["wall_s"] for r in agents[suite] if r["case"] == key)
+            for suite, key, name in CASES
+        }
+        metrics[mode] = {
+            "times": times,
+            "completed": [sum(r.get("exit") == 0 for r in rows) for rows in agents.values()],
+            "repair": sum(r["exit"] == 0 and r.get("original_tests_executed", True) for r in repair[mode]),
+            "long_tokens": long[0]["usage"]["prompt_tokens"],
+            "long_wall": median(r["wall_s"] for r in long),
+            "prefill": median(r["timings"]["prompt_per_second"] for r in long),
+            "output": median((r["usage"]["completion_tokens"] - 1) / (r["wall_s"] - r["first_any_s"]) for r in stream),
+            "first_visible": median([r["first_visible_s"] for r in stream if r["first_visible_s"] is not None] or [float("nan")]),
+            "stream_tokens": median(r["usage"]["completion_tokens"] for r in stream),
+            "stream_wall": median(r["wall_s"] for r in stream),
+            "visible_count": sum(r["first_visible_s"] is not None for r in stream),
+            "strict_api": sum(strict_answer(r) for r in data["modes"] if r["mode"] == api_mode),
+        }
+    return metrics
+
+
 def compare():
     kitani = read("kitani_comparison")
     previous_repair = read("extra_repair_independent")
@@ -55,29 +82,71 @@ def compare():
                 "stream": read(stream_name),
             }
             repair = {mode: previous_repair[f"{model}_{mode}"] for mode in ("none", "medium")}
-        metrics = {}
-        for mode, api_mode in (("none", "off"), ("medium", "on")):
-            long = [r for r in data["long"] if r["mode"] == api_mode and r["units"] == 2048]
-            stream = [r for r in data["stream"] if r["mode"] == api_mode]
-            agents = {suite: [r for r in data[f"agents_{suite}"] if r["mode"] == mode] for suite in ("clean", "extra")}
-            times = {
-                name: median(r["wall_s"] for r in agents[suite] if r["case"] == key)
-                for suite, key, name in CASES
-            }
-            metrics[mode] = {
-                "times": times,
-                "completed": [sum(r.get("exit") == 0 for r in rows) for rows in agents.values()],
-                "repair": sum(r["exit"] == 0 and r.get("original_tests_executed", True) for r in repair[mode]),
-                "long_tokens": long[0]["usage"]["prompt_tokens"],
-                "long_wall": median(r["wall_s"] for r in long),
-                "prefill": median(r["timings"]["prompt_per_second"] for r in long),
-                "output": median((r["usage"]["completion_tokens"] - 1) / (r["wall_s"] - r["first_any_s"]) for r in stream),
-                "first_visible": median(r["first_visible_s"] for r in stream if r["first_visible_s"] is not None),
-                "visible_count": sum(r["first_visible_s"] is not None for r in stream),
-                "strict_api": sum(strict_answer(r) for r in data["modes"] if r["mode"] == api_mode),
-            }
-        stats[model] = metrics
+        stats[model] = metrics_for(data, repair)
     return stats
+
+
+def speculation_markdown(on, off, row):
+    results = (on, off)
+    modes = ("none", "medium")
+    archived = read("kitani_comparison")
+    current = read("kitani_no_mtp")
+
+    def values(metric):
+        return [" / ".join(metric(result[mode]) for mode in modes) for result in results]
+
+    def wins(first, second):
+        return sum(first[mode]["times"][case] < second[mode]["times"][case]
+                   for mode in modes for _, _, case in CASES)
+
+    gains = [100 * (on[mode]["output"] / off[mode]["output"] - 1) for mode in modes]
+    gateway_posts = current["run_metadata"]["gateway_posts_during_benchmark"]
+    lines = [
+        "## Kitani с MTP и без MTP",
+        "",
+        f"Один и тот же Gufo 0.40.0, GGUF, проектор и три серверных слота. Для второй серии контейнер запущен с `--speculative off`. Запросы последовательные, профиль Hermes отдельный, задания и настройки рассуждений повторены. Шлюз принял {gateway_posts} запросов генерации через основной прокси за серию без MTP. Для базы MTP использована предыдущая серия на той же машине.",
+        "",
+        f"В Hermes MTP быстрее в {wins(on, off)} из 12 сочетаний задачи и режима. Обычная генерация без MTP быстрее в {wins(off, on)} из 12. Время включает работу инструментов и возможные повторные вызовы модели.",
+        "",
+        f"Выдача в коротком потоке с MTP быстрее на {fmt(gains[0], 0)}% без рассуждений и на {fmt(gains[1], 0)}% с ними. Медианное число выходных токенов совпало в каждом режиме. На длинном входе с коротким ответом запуск без MTP завершался примерно на полсекунды раньше.",
+        "",
+        "Значения в ячейках идут в порядке **без рассуждений / с рассуждениями**.",
+        "",
+        row("Задание Hermes · медиана, с", ["MTP включён", "MTP выключен"]),
+        "|---|---:|---:|",
+    ]
+    for _, _, title in CASES:
+        lines.append(row(title, values(lambda r: fmt(r["times"][title], 2))))
+    lines.extend(["", row("Прямой API", ["MTP включён", "MTP выключен"]), "|---|---:|---:|"])
+    for title, metric, digits in (
+        ("Полный ответ на длинном входе, с", "long_wall", 2),
+        ("Обработка длинного входа, ток/с", "prefill", 1),
+        ("Скорость выдачи в коротком потоке, ток/с", "output", 1),
+        ("Полное время короткого потока, с", "stream_wall", 2),
+        ("Выходные токены короткого потока", "stream_tokens", 0),
+    ):
+        lines.append(row(title, values(lambda r: fmt(r[metric], digits))))
+    lines.extend(["", row("Качество и результаты запусков", ["MTP включён", "MTP выключен"]), "|---|---:|---:|"])
+    lines.append(row("Hermes · код завершения 0", values(lambda r: f"{sum(r['completed'])}/18")))
+    lines.append(row("Исправление функции · независимые unit-тесты", values(lambda r: f"{r['repair']}/3")))
+    lines.append(row("Короткие задания API · верное значение и строгий формат", values(lambda r: f"{r['strict_api']}/9")))
+    for case, title in (
+        ("csv", "CSV · правильные сумма и среднее в JSON"),
+        ("code", "Python · ответ ровно 2870"),
+        ("document", "Документ · JSON с пятью ожидаемыми полями"),
+    ):
+        lines.append(row(title, [
+            " / ".join(f"{dataset['agent_checks'][model][case][mode]}/3" for mode in modes)
+            for dataset, model in ((archived, "kitani"), (current, "kitani_no_mtp"))
+        ]))
+    lines.extend([
+        "",
+        "Скорость выдачи оценивается по короткому потоку от первого фрагмента до конца. Без MTP один запуск Hermes вернул ненулевой код из-за ошибки записи временного файла в задаче на сумму квадратов. Финальный ответ содержал правильное число. По независимым тестам правок, проверенным полям и строгому формату результаты серий совпали.",
+        "",
+        "[Замеры без MTP по прогонам](data/kitani_no_mtp.json)",
+        "",
+    ])
+    return lines
 
 
 def markdown(stats):
@@ -158,6 +227,8 @@ def markdown(stats):
         "[Замеры по прогонам](data/kitani_comparison.json) · [Отчёт по исходной серии](README.md)",
         "",
     ])
+    off = read("kitani_no_mtp")
+    lines.extend(speculation_markdown(stats["kitani"], metrics_for(off, off["repair_independent"]), row))
     return "\n".join(lines)
 
 

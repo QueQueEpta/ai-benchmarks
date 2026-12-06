@@ -208,55 +208,68 @@ def model_summary():
 
 
 def kitani_highlights():
-    from kitani_comparison import CASES, DISK, ENGINES, MODELS, NAMES, QUANTS, compare, fmt
+    from kitani_comparison import DISK, ENGINES, MODELS, NAMES, QUANTS, compare, fmt, metrics_for
 
     stats = compare()
-    fig = plt.figure(figsize=(7.2, 9), facecolor=BG)
-    words(fig, .068, .947, "@pleasurequant  /  AI BENCHMARKS", 12, ACCENT, "bold")
-    words(fig, .068, .882, "Kitani Qwen4 в Hermes", 30, WHITE, "bold")
-    words(fig, .068, .792, "Ryzen AI Max+ 395 · Radeon 8060S · 128 ГБ", 15, MUTED)
-    words(fig, .068, .745, "Те же задания, два режима рассуждений", 14)
+    off = read("kitani_no_mtp")
+    speculation = (stats["kitani"], metrics_for(off, off["repair_independent"]))
+    fig = plt.figure(figsize=(7.2, 10.2), facecolor=BG)
+    words(fig, .065, .958, "@pleasurequant  /  AI BENCHMARKS", 12, ACCENT, "bold")
+    words(fig, .065, .902, "Kitani Qwen4 в Hermes", 30, WHITE, "bold")
+    words(fig, .065, .830, "Ryzen AI Max+ 395 · Radeon 8060S · 128 ГБ", 14, MUTED)
 
-    columns = (.380, .590, .808)
+    words(fig, .065, .766, "Три модели с MTP", 17, WHITE, "bold")
+    columns = (.385, .594, .809)
     for x, name, engine in zip(columns, NAMES, ENGINES, strict=True):
-        words(fig, x, .682, name, 13, WHITE, "bold", "center")
-        words(fig, x, .650, engine, 11, ACCENT if engine == "Gufo" else MUTED, align="center")
+        words(fig, x, .720, name, 12, WHITE, "bold", "center")
+        words(fig, x, .692, engine, 10, MUTED, align="center")
 
-    def values(metric):
-        return tuple(stats[key]["none"][metric] for key in MODELS)
-
-    repair = tuple(sum(stats[key][mode]["repair"] for mode in ("none", "medium")) for key in MODELS)
-    repair_name = CASES[4][2]
     rows = (
         ("Файлы, ГБ ↓", DISK, 2, False),
         ("Квант", QUANTS, None, False),
-        ("Вход, ток/с ↑", values("prefill"), 0, True),
-        ("Выход, ток/с ↑", values("output"), 1, True),
-        ("Правка OFF, с ↓", tuple(stats[k]["none"]["times"][repair_name] for k in MODELS), 1, False),
-        ("Правка ON, с ↓", tuple(stats[k]["medium"]["times"][repair_name] for k in MODELS), 1, False),
-        ("Правки с тестами", repair, 0, True),
+        ("Вход, ток/с ↑", tuple(stats[k]["none"]["prefill"] for k in MODELS), 0, True),
+        ("Выход, ток/с ↑", tuple(stats[k]["none"]["output"] for k in MODELS), 1, True),
     )
     for i, (caption, values, decimals, descending) in enumerate(rows):
-        y = .555 - .061*i
-        block(fig, .068, y, .864, .052)
-        words(fig, .084, y+.038, caption, 10.2, MUTED, "bold")
+        y = .620 - .043*i
+        block(fig, .065, y, .87, .036)
+        words(fig, .081, y+.0275, caption, 10, MUTED, "bold")
         ranks = sorted(set(values), reverse=descending)
         for x, value in zip(columns, values, strict=True):
             number = value if decimals is None else fmt(value, decimals)
-            if i == 6:
-                number += "/6"
             color = WHITE if decimals is None else PLACE_COLORS[ranks.index(value)]
-            words(fig, x, y+.041, number, 11 if decimals is None else 16, color, "bold", "center")
+            words(fig, x, y+.028, number, 11 if decimals is None else 14, color, "bold", "center")
 
-    kitani_wins = sum(
-        stats["kitani"][mode]["times"][case] < min(stats[k][mode]["times"][case] for k in MODELS[:2])
-        for mode in ("none", "medium") for _, _, case in CASES
+    words(fig, .065, .457, "Kitani · что даёт MTP", 19, WHITE, "bold")
+    xs = (.418, .565, .715, .862)
+    for x, heading in ((.49, "Без рассуждений"), (.79, "С рассуждениями")):
+        words(fig, x, .410, heading, 10.5, MUTED, "bold", "center")
+    for x, heading in zip(xs, ("MTP", "Без MTP")*2, strict=True):
+        words(fig, x, .382, heading, 10, ACCENT if heading == "MTP" else MUTED, align="center")
+
+    comparison_rows = (
+        ("Выход, ток/с ↑", lambda r: r["output"], 1, True, ""),
+        ("Правка кода, с ↓", lambda r: r["times"]["Исправление функции и тесты"], 1, False, ""),
+        ("Правки прошли тесты", lambda r: r["repair"], 0, True, "/3"),
+        ("Строгий формат API", lambda r: r["strict_api"], 0, True, "/9"),
     )
-    words(fig, .068, .167, f"Kitani быстрее обеих в {kitani_wins} из 12 замеров Hermes.", 13, WHITE, "bold")
-    words(fig, .068, .129, "Qwen3.8 точнее держит строгий формат в API.", 13, WHITE)
-    block(fig, .068, .094, .864, .002, RULE)
-    words(fig, .068, .079, "Вход ≈30 тыс. токенов, выход — короткий поток без рассуждений.\n"
-          "Правка — медиана 3 прогонов без / с рассуждениями. Размер без vision.", 9, MUTED)
+    for i, (caption, metric, decimals, descending, suffix) in enumerate(comparison_rows):
+        y = .323 - .043*i
+        block(fig, .065, y, .87, .036)
+        words(fig, .081, y+.0275, caption, 9.6, MUTED, "bold")
+        for j, mode in enumerate(("none", "medium")):
+            values = [metric(stat[mode]) for stat in speculation]
+            best = (max if descending else min)(values)
+            for x, value in zip(xs[2*j:2*j+2], values, strict=True):
+                color = PLACE_COLORS[0] if value == best else PLACE_COLORS[1]
+                words(fig, x, y+.029, fmt(value, decimals)+suffix, 12.5, color, "bold", "center")
+
+    on, without = speculation
+    gains = tuple(100 * (on[m]["output"] / without[m]["output"] - 1) for m in ("none", "medium"))
+    gain_text = " / ".join(("+" if g > 0 else "") + fmt(g, 0) + "%" for g in gains)
+    words(fig, .065, .163, f"С MTP скорость выдачи {gain_text}", 15, WHITE, "bold")
+    words(fig, .065, .120, "Медианы 3 повторов. Вход ≈30 тыс. токенов, выход — короткий поток.\n"
+          "Скорости в верхней таблице без рассуждений. Размер файлов без vision.", 9.2, MUTED)
     save(fig, "../telegram-highlights.png")
 
 
