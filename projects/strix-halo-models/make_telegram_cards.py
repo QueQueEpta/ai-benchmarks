@@ -157,11 +157,9 @@ def mtp():
     save(fig, "06-qwen4-mtp.png")
 
 
-def model_summary(standalone=False):
+def model_summary():
     fig = card(
-        None if standalone else 7,
-        "Три модели для Hermes" if standalone else "Вес, квант, скорость",
-        "AMD Strix Halo · Radeon 8060S · MTP включён" if standalone else "Три модели на AMD Strix Halo",
+        7, "Вес, квант, скорость", "Три модели на AMD Strix Halo",
         "Текстовые файлы с MTP и n-gram, без vision.\n"
         "Вход ≈30 тыс. токенов, выход — короткий поток.\n"
         "Медианы 3 прогонов без рассуждений.",
@@ -202,17 +200,64 @@ def model_summary(standalone=False):
             number = f"{value:,.{decimals}f}".replace(",", " ").replace(".", ",")
             words(fig, x, y+.064, number, 23, PLACE_COLORS[ordered.index(value)], "bold", "center")
 
-    if standalone:
-        words(fig, .075, .197, "Для длинных задач в Hermes выбираю Qwen3.8.", 14, WHITE, "bold")
-        words(fig, .075, .158, "GigaChat4 компактнее всех и вторая по скорости выдачи.", 12, MUTED)
-        save(fig, "../telegram-highlights.png")
-        return
-
     for x, color, caption in zip((.083, .376, .669), PLACE_COLORS,
                                  ("1-е место", "2-е место", "3-е место"), strict=True):
         block(fig, x, .159, .021, .0165, color)
         words(fig, x+.032, .177, caption, 13, MUTED)
     save(fig, "07-model-summary.png")
+
+
+def kitani_highlights():
+    from kitani_comparison import CASES, DISK, ENGINES, MODELS, NAMES, QUANTS, compare, fmt
+
+    stats = compare()
+    fig = plt.figure(figsize=(7.2, 9), facecolor=BG)
+    words(fig, .068, .947, "@pleasurequant  /  AI BENCHMARKS", 12, ACCENT, "bold")
+    words(fig, .068, .882, "Kitani Qwen4 в Hermes", 30, WHITE, "bold")
+    words(fig, .068, .792, "Ryzen AI Max+ 395 · Radeon 8060S · 128 ГБ", 15, MUTED)
+    words(fig, .068, .745, "Те же задания, два режима рассуждений", 14)
+
+    columns = (.380, .590, .808)
+    for x, name, engine in zip(columns, NAMES, ENGINES, strict=True):
+        words(fig, x, .682, name, 13, WHITE, "bold", "center")
+        words(fig, x, .650, engine, 11, ACCENT if engine == "Gufo" else MUTED, align="center")
+
+    def values(metric):
+        return tuple(stats[key]["none"][metric] for key in MODELS)
+
+    repair = tuple(sum(stats[key][mode]["repair"] for mode in ("none", "medium")) for key in MODELS)
+    repair_name = CASES[4][2]
+    rows = (
+        ("Файлы, ГБ ↓", DISK, 2, False),
+        ("Квант", QUANTS, None, False),
+        ("Вход, ток/с ↑", values("prefill"), 0, True),
+        ("Выход, ток/с ↑", values("output"), 1, True),
+        ("Правка OFF, с ↓", tuple(stats[k]["none"]["times"][repair_name] for k in MODELS), 1, False),
+        ("Правка ON, с ↓", tuple(stats[k]["medium"]["times"][repair_name] for k in MODELS), 1, False),
+        ("Правки с тестами", repair, 0, True),
+    )
+    for i, (caption, values, decimals, descending) in enumerate(rows):
+        y = .555 - .061*i
+        block(fig, .068, y, .864, .052)
+        words(fig, .084, y+.038, caption, 10.2, MUTED, "bold")
+        ranks = sorted(set(values), reverse=descending)
+        for x, value in zip(columns, values, strict=True):
+            number = value if decimals is None else fmt(value, decimals)
+            if i == 6:
+                number += "/6"
+            color = WHITE if decimals is None else PLACE_COLORS[ranks.index(value)]
+            words(fig, x, y+.041, number, 11 if decimals is None else 16, color, "bold", "center")
+
+    kitani_wins = sum(
+        stats["kitani"][mode]["times"][case] < min(stats[k][mode]["times"][case] for k in MODELS[:2])
+        for mode in ("none", "medium") for _, _, case in CASES
+    )
+    words(fig, .068, .167, f"Kitani быстрее обеих в {kitani_wins} из 12 замеров Hermes.", 13, WHITE, "bold")
+    words(fig, .068, .129, "Qwen3.8 точнее держит строгий формат в API.", 13, WHITE)
+    block(fig, .068, .094, .864, .002, RULE)
+    words(fig, .068, .079, "Вход ≈30 тыс. токенов, выход — короткий поток без рассуждений.\n"
+          "Правка — медиана 3 прогонов без / с рассуждениями. Размер без vision.", 9, MUTED)
+    save(fig, "../telegram-highlights.png")
 
 
 if __name__ == "__main__":
@@ -225,4 +270,4 @@ if __name__ == "__main__":
     first_visible()
     mtp()
     model_summary()
-    model_summary(standalone=True)
+    kitani_highlights()

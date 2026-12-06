@@ -26,4 +26,7 @@ python benchmark_api.py --base-url http://localhost:8000/v1 --model local --engi
 python -m pip install -r requirements.txt
 python make_charts.py
 python make_telegram_cards.py
+python kitani_comparison.py
 ```
+
+Для серии Kitani на Gufo повторите те же шесть заданий Hermes и серии API. При выключенных рассуждениях задайте в Chat Completions `reasoning_effort: "none"` и `chat_template_kwargs.enable_thinking: false`, при включённых — `"medium"` и `true`. В обеих сериях передайте `cache_prompt: false`. Серверные параметры и данные серий приведены в [дополнении про Kitani](KITANI.md).
