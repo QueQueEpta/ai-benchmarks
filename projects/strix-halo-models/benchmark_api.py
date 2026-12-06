@@ -18,6 +18,10 @@ LONG = {
     for units in (128, 1024, 2048)
 }
 STREAM = "Напиши связное объяснение круговорота воды в природе на русском языке, не менее 200 слов."
+ALIBABA_SAMPLING = {
+    False: dict(temperature=0.7, top_p=0.80, presence_penalty=1.5, top_k=20, min_p=0.0, repeat_penalty=1.0),
+    True: dict(temperature=1.0, top_p=0.95, presence_penalty=0.0, top_k=20, min_p=0.0, repeat_penalty=1.0),
+}
 
 
 def stream_result(response, started):
@@ -54,6 +58,10 @@ def request(args, prompt, thinking):
         body.update(enable_thinking=thinking, prompt_cache_policy="no_store")
     else:
         body.update(chat_template_kwargs={"enable_thinking": thinking}, cache_prompt=False)
+    if args.engine == "gufo":
+        body["reasoning_effort"] = "high" if thinking else "none"
+        if args.alibaba_presets:
+            body.update(ALIBABA_SAMPLING[thinking])
     if body["stream"]:
         body["stream_options"] = {"include_usage": True}
     headers = {"Content-Type": "application/json"}
@@ -79,10 +87,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-url", required=True)
     parser.add_argument("--model", required=True)
-    parser.add_argument("--engine", choices=("halogen", "llamacpp"), required=True)
+    parser.add_argument("--engine", choices=("halogen", "llamacpp", "gufo"), required=True)
+    parser.add_argument("--alibaba-presets", action="store_true", help="use the Qwen4 sampling presets with Gufo")
     parser.add_argument("--suite", choices=("short", "long", "stream"), required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
+    if args.alibaba_presets and args.engine != "gufo":
+        parser.error("--alibaba-presets requires --engine gufo")
     suites = {"short": SHORT, "long": LONG, "stream": {"stream": STREAM}}
     rows = []
     for case, prompt in suites[args.suite].items():

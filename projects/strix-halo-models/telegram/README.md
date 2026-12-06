@@ -1,6 +1,6 @@
 # Альбом для Telegram
 
-[Новая карточка с Kitani Qwen4 на Gufo](../telegram-highlights.png) · [Сравнение с Qwen3.8 и предыдущей Qwen4](../KITANI.md)
+[Карточка Kitani Qwen4 с пресетами Alibaba](../telegram-highlights.png) · [Сравнение с прежними настройками](../KITANI.md#пресеты-alibaba)
 
 Альбом исходной серии от 3–4 декабря. Семь карточек PNG, 1080 × 1350, и [текст поста](../telegram-post.txt).
 
