@@ -1,0 +1,6 @@
+# Empty context lines in unified diffs contain a single space.
+*.patch text eol=lf whitespace=-blank-at-eol
+*.py text eol=lf
+*.csv text eol=lf
+*.jsonl text eol=lf
+*.png binary
