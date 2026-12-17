@@ -21,7 +21,7 @@ def text(x,y,s,size=13,color=white,bold=False,align="left"):
 def rule(y):
     fig.add_artist(plt.Line2D([.052,.946],[y,y],lw=1,color=line))
 text(.053,.952,"HERMES    /    ПАМЯТЬ ДИАЛОГА",13,colors["memory"],True)
-text(.946,.952,"QWEN4-35B-A3B  ·  HT4  ·  KV8     /     @pleasurequant",11,grey,False,"right")
+text(.946,.952,"17.12.2026    ·    QWEN4-35B-A3B    ·    HT4    ·    KV8",11,grey,False,"right")
 text(.051,.893,"Сколько деталей вернул Hermes?",30,white,True)
 text(.053,.846,"25 диалогов в журнале на 541 771 токен. Пользователь не просил запоминать факты.",13.5,grey)
 rule(.811)

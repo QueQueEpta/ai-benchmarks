@@ -8,11 +8,11 @@
 
 **Сохранить цитату и применить последнее решение — две разные задачи.** В одном тесте с заказами цитаты подняли результат с 37 до 42 деталей из 50. Реестр помог восстановить все 18 актуальных решений на каждом пороге. При сверке нашёлся и обратный случай, когда модель уже видела новую реплику, а реестр ещё хранил старое решение.
 
-16–17 декабря 2026 · AMD Strix Halo · Qwen4-35B-A3B Abliterated HT4 · Halogen 0.22.4 · KV8 · [@pleasurequant](https://t.me/pleasurequant)
+16–17 декабря 2026 · AMD Strix Halo · Qwen4-35B-A3B Abliterated HT4 · Halogen 0.22.4 · KV8
 
-[<img src="cards/01-compression.png" alt="Время на сжатие журнала при трёх порогах" width="48%">](cards/01-compression.png) [<img src="cards/02-recall.png" alt="Сохранность кодов и деталей диалога после каждого сжатия при 128k" width="48%">](cards/02-recall.png)
+[<img src="experiments/natural/recall.png" alt="Что осталось от 50 деталей диалога при трёх порогах" width="48%">](experiments/natural/recall.png) [<img src="experiments/ledger/comparison.png" alt="Проверка решений с реестром, с цитатами и без справки" width="48%">](experiments/ledger/comparison.png)
 
-[Воспроизведение](REPRODUCE.md) · [Проверка сводных чисел](scripts/check_experiments.py) · [Пересказ и KV-кеш в SealKV](experiments/ledger/SEALKV.md) · [Карточки и пост](telegram.md)
+[Воспроизведение](REPRODUCE.md) · [Проверка сводных чисел](scripts/check_experiments.py) · [Пересказ и KV-кеш в SealKV](experiments/ledger/SEALKV.md)
 
 ## Что менял в каждом эксперименте
 

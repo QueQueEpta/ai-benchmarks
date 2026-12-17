@@ -13,7 +13,3 @@ interpreter
 *.log
 .env*
 __pycache__/
-cards/preview.png
-cards/source/*.svg
-cards/source/*-small.png
-cards/source/stats.json

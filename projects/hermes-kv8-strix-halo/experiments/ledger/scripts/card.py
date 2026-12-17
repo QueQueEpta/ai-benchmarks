@@ -27,7 +27,7 @@ def text(x,y,s,size=13,color=white,bold=False,align="left"):
 def rule(y):
     fig.add_artist(plt.Line2D([.052,.946],[y,y],lw=1,color=line))
 text(.053,.954,"HERMES    /    РЕЕСТР РЕШЕНИЙ",13,on,True)
-text(.946,.954,"QWEN4-35B-A3B  ·  HT4  ·  KV8     /     @pleasurequant",11,grey,False,"right")
+text(.946,.954,"17.12.2026    ·    QWEN4-35B-A3B    ·    HT4    ·    KV8",11,grey,False,"right")
 text(.051,.898,"Помнит ли агент последнее решение?",28,white,True)
 text(.053,.852,"543 603 токена  ·  18 заказов  ·  25 диалогов  ·  до 1 280 токенов на всю справку",13,grey)
 rule(.811)

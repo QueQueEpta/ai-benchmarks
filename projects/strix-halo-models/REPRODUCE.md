@@ -25,7 +25,6 @@ python benchmark_api.py --base-url http://localhost:8000/v1 --model local --engi
 ```bash
 python -m pip install -r requirements.txt
 python make_charts.py
-python make_telegram_cards.py
 python kitani_comparison.py
 ```
 

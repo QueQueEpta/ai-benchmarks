@@ -23,7 +23,7 @@ def label(x,y,s,size=13,c=white,b=False,align="left"):
 def rule(y):
     fig.add_artist(plt.Line2D([.055,.946],[y,y],lw=1,color=line))
 label(.055,.955,"HERMES    /    ПАМЯТЬ ДИАЛОГА",13,mint,True)
-label(.945,.955,"QWEN4-35B-A3B  ·  HT4  ·  KV8     /     @pleasurequant",11,muted,False,"right")
+label(.945,.955,"16.12.2026    ·    QWEN4-35B-A3B    ·    HT4    ·    KV8",11,muted,False,"right")
 label(.053,.897,"Что осталось от 50 деталей?",32,white,True)
 label(.055,.849,"25 коротких диалогов в журнале на 541 771 токен. Просьбы запомнить не было.",14,muted)
 rule(.814)

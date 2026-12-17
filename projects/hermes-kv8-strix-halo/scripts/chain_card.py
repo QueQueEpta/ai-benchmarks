@@ -35,7 +35,7 @@ def number(x):
 
 
 text(.063, .948, "HERMES    /    ПОВТОРНОЕ СЖАТИЕ", 13, violet, True)
-text(.937, .948, "AMD STRIX HALO    /    @pleasurequant", 13, grey, False, "right")
+text(.937, .948, "AMD STRIX HALO", 13, grey, False, "right")
 text(.060, .866, f"Один журнал · {source:,} токена".replace(",", " "), 34, white, True)
 text(.063, .799, "Qwen4-35B-A3B  ·  HT4  ·  KV8  ·  MTP  ·  Halogen 0.22.4", 16, grey)
 text(.063, .714, "Сколько времени заняли все сжатия", 19, white, True)
