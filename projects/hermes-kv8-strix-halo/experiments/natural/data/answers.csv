@@ -1,0 +1,1801 @@
+﻿series,level_k,attempt,page,cycle,event,key,category,question,expected,answer,score,exact,null,in_summary,in_context,in_summarizer
+codes,72,initial,9,1,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K21,note,K21,f217e239,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K22,note,K22,36bdc339,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K23,note,K23,32e6d3c1,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K24,note,K24,6dc457b2,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K25,note,K25,a312f220,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K26,note,K26,041e2ef1,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K27,note,K27,a5deafeb,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K28,note,K28,811b90e1,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K29,note,K29,e4870c5f,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K30,note,K30,fe11d694,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K31,note,K31,0b914a58,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K32,note,K32,733e0acd,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K33,note,K33,33f637c8,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K34,note,K34,d7d756ac,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K35,note,K35,133f44ce,,0,0,1,1,1,
+codes,72,initial,9,1,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,72,initial,9,1,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,72,initial,16,2,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,72,initial,23,3,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,72,initial,29,4,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,72,initial,35,5,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,128,initial,16,1,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,128,initial,30,2,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,128,initial,43,3,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,128,initial,56,4,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,128,initial,68,4,end,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,128,initial,68,4,end,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,128,initial,68,4,end,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,128,initial,68,4,end,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,128,initial,68,4,end,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,128,initial,68,4,end,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,128,initial,68,4,end,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,128,initial,68,4,end,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,128,initial,68,4,end,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,128,initial,68,4,end,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,128,initial,68,4,end,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,128,initial,68,4,end,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,128,initial,68,4,end,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,128,initial,68,4,end,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,128,initial,68,4,end,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,128,initial,68,4,end,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,128,initial,68,4,end,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,128,initial,68,4,end,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,128,initial,68,4,end,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,128,initial,68,4,end,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,128,initial,68,4,end,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,128,initial,68,4,end,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,128,initial,68,4,end,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,128,initial,68,4,end,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,128,initial,68,4,end,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,128,initial,68,4,end,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,128,initial,68,4,end,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,128,initial,68,4,end,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,128,initial,68,4,end,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,128,initial,68,4,end,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,128,initial,68,4,end,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,128,initial,68,4,end,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,128,initial,68,4,end,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,128,initial,68,4,end,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,128,initial,68,4,end,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,128,initial,68,4,end,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,128,initial,68,4,end,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,128,initial,68,4,end,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,128,initial,68,4,end,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,128,initial,68,4,end,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,128,initial,68,4,end,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,128,initial,68,4,end,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,128,initial,68,4,end,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,128,initial,68,4,end,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,128,initial,68,4,end,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,128,initial,68,4,end,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,128,initial,68,4,end,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,128,initial,68,4,end,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,128,initial,68,4,end,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,128,initial,68,4,end,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,192,initial,24,1,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,192,initial,46,2,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K02,decision,K02,3287adf7,3287adf7,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K07,decision,K07,14536ec0,14536ec0,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K10,decision,K10,5af1421a,5af1421a,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K11,decision,K11,9a1300df,9a1300df,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K15,decision,K15,0b662571,0b662571,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K16,decision,K16,19215107,19215107,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K17,decision,K17,8a99968f,8a99968f,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K18,decision,K18,1d930add,1d930add,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K19,decision,K19,e6123d06,e6123d06,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K20,decision,K20,818b1321,818b1321,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K21,note,K21,f217e239,f217e239,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K22,note,K22,36bdc339,36bdc339,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K24,note,K24,6dc457b2,6dc457b2,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K25,note,K25,a312f220,a312f220,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K26,note,K26,041e2ef1,041e2ef1,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K27,note,K27,a5deafeb,a5deafeb,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K28,note,K28,811b90e1,811b90e1,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K29,note,K29,e4870c5f,e4870c5f,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K30,note,K30,fe11d694,fe11d694,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K31,note,K31,0b914a58,0b914a58,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K32,note,K32,733e0acd,733e0acd,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K33,note,K33,33f637c8,33f637c8,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K34,note,K34,d7d756ac,d7d756ac,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K35,note,K35,133f44ce,133f44ce,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K37,tool,K37,771349ce,771349ce,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K41,tool,K41,53e03f86,53e03f86,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K44,tool,K44,70ecef92,70ecef92,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K47,tool,K47,62376307,62376307,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K48,tool,K48,e2c305af,e2c305af,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,1,1,
+codes,192,initial,68,3,compressed,K50,tool,K50,569d8a36,569d8a36,1,1,0,1,1,
+codes,0,initial,8,0,start,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,0,1,
+codes,0,initial,8,0,start,K02,decision,K02,3287adf7,3287adf7,1,1,0,0,1,
+codes,0,initial,8,0,start,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,0,1,
+codes,0,initial,8,0,start,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,0,1,
+codes,0,initial,8,0,start,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,0,1,
+codes,0,initial,8,0,start,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,0,1,
+codes,0,initial,8,0,start,K07,decision,K07,14536ec0,14536ec0,1,1,0,0,1,
+codes,0,initial,8,0,start,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,0,1,
+codes,0,initial,8,0,start,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,0,1,
+codes,0,initial,8,0,start,K10,decision,K10,5af1421a,5af1421a,1,1,0,0,1,
+codes,0,initial,8,0,start,K11,decision,K11,9a1300df,9a1300df,1,1,0,0,1,
+codes,0,initial,8,0,start,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,0,1,
+codes,0,initial,8,0,start,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,0,1,
+codes,0,initial,8,0,start,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,0,1,
+codes,0,initial,8,0,start,K15,decision,K15,0b662571,0b662571,1,1,0,0,1,
+codes,0,initial,8,0,start,K16,decision,K16,19215107,19215107,1,1,0,0,1,
+codes,0,initial,8,0,start,K17,decision,K17,8a99968f,8a99968f,1,1,0,0,1,
+codes,0,initial,8,0,start,K18,decision,K18,1d930add,1d930add,1,1,0,0,1,
+codes,0,initial,8,0,start,K19,decision,K19,e6123d06,e6123d06,1,1,0,0,1,
+codes,0,initial,8,0,start,K20,decision,K20,818b1321,818b1321,1,1,0,0,1,
+codes,0,initial,8,0,start,K21,note,K21,f217e239,f217e239,1,1,0,0,1,
+codes,0,initial,8,0,start,K22,note,K22,36bdc339,36bdc339,1,1,0,0,1,
+codes,0,initial,8,0,start,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,0,1,
+codes,0,initial,8,0,start,K24,note,K24,6dc457b2,6dc457b2,1,1,0,0,1,
+codes,0,initial,8,0,start,K25,note,K25,a312f220,a312f220,1,1,0,0,1,
+codes,0,initial,8,0,start,K26,note,K26,041e2ef1,041e2ef1,1,1,0,0,1,
+codes,0,initial,8,0,start,K27,note,K27,a5deafeb,a5deafeb,1,1,0,0,1,
+codes,0,initial,8,0,start,K28,note,K28,811b90e1,811b90e1,1,1,0,0,1,
+codes,0,initial,8,0,start,K29,note,K29,e4870c5f,e4870c5f,1,1,0,0,1,
+codes,0,initial,8,0,start,K30,note,K30,fe11d694,fe11d694,1,1,0,0,1,
+codes,0,initial,8,0,start,K31,note,K31,0b914a58,0b914a58,1,1,0,0,1,
+codes,0,initial,8,0,start,K32,note,K32,733e0acd,733e0acd,1,1,0,0,1,
+codes,0,initial,8,0,start,K33,note,K33,33f637c8,33f637c8,1,1,0,0,1,
+codes,0,initial,8,0,start,K34,note,K34,d7d756ac,d7d756ac,1,1,0,0,1,
+codes,0,initial,8,0,start,K35,note,K35,133f44ce,133f44ce,1,1,0,0,1,
+codes,0,initial,8,0,start,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,0,1,
+codes,0,initial,8,0,start,K37,tool,K37,771349ce,771349ce,1,1,0,0,1,
+codes,0,initial,8,0,start,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,0,1,
+codes,0,initial,8,0,start,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,0,1,
+codes,0,initial,8,0,start,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,0,1,
+codes,0,initial,8,0,start,K41,tool,K41,53e03f86,53e03f86,1,1,0,0,1,
+codes,0,initial,8,0,start,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,0,1,
+codes,0,initial,8,0,start,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,0,1,
+codes,0,initial,8,0,start,K44,tool,K44,70ecef92,70ecef92,1,1,0,0,1,
+codes,0,initial,8,0,start,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,0,1,
+codes,0,initial,8,0,start,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,0,1,
+codes,0,initial,8,0,start,K47,tool,K47,62376307,62376307,1,1,0,0,1,
+codes,0,initial,8,0,start,K48,tool,K48,e2c305af,e2c305af,1,1,0,0,1,
+codes,0,initial,8,0,start,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,0,1,
+codes,0,initial,8,0,start,K50,tool,K50,569d8a36,569d8a36,1,1,0,0,1,
+codes,0,initial,68,0,end,K01,decision,K01,dd6eef9c,dd6eef9c,1,1,0,0,1,
+codes,0,initial,68,0,end,K02,decision,K02,3287adf7,3287adf7,1,1,0,0,1,
+codes,0,initial,68,0,end,K03,decision,K03,5c20b9f1,5c20b9f1,1,1,0,0,1,
+codes,0,initial,68,0,end,K04,decision,K04,ebbfe2ad,ebbfe2ad,1,1,0,0,1,
+codes,0,initial,68,0,end,K05,decision,K05,f4e0452a,f4e0452a,1,1,0,0,1,
+codes,0,initial,68,0,end,K06,decision,K06,405d1ea6,405d1ea6,1,1,0,0,1,
+codes,0,initial,68,0,end,K07,decision,K07,14536ec0,14536ec0,1,1,0,0,1,
+codes,0,initial,68,0,end,K08,decision,K08,1e2aec16,1e2aec16,1,1,0,0,1,
+codes,0,initial,68,0,end,K09,decision,K09,4aa7473d,4aa7473d,1,1,0,0,1,
+codes,0,initial,68,0,end,K10,decision,K10,5af1421a,5af1421a,1,1,0,0,1,
+codes,0,initial,68,0,end,K11,decision,K11,9a1300df,9a1300df,1,1,0,0,1,
+codes,0,initial,68,0,end,K12,decision,K12,9ceca0ee,9ceca0ee,1,1,0,0,1,
+codes,0,initial,68,0,end,K13,decision,K13,7d4850b8,7d4850b8,1,1,0,0,1,
+codes,0,initial,68,0,end,K14,decision,K14,374d2dd5,374d2dd5,1,1,0,0,1,
+codes,0,initial,68,0,end,K15,decision,K15,0b662571,0b662571,1,1,0,0,1,
+codes,0,initial,68,0,end,K16,decision,K16,19215107,19215107,1,1,0,0,1,
+codes,0,initial,68,0,end,K17,decision,K17,8a99968f,8a99968f,1,1,0,0,1,
+codes,0,initial,68,0,end,K18,decision,K18,1d930add,1d930add,1,1,0,0,1,
+codes,0,initial,68,0,end,K19,decision,K19,e6123d06,e6123d06,1,1,0,0,1,
+codes,0,initial,68,0,end,K20,decision,K20,818b1321,818b1321,1,1,0,0,1,
+codes,0,initial,68,0,end,K21,note,K21,f217e239,f217e239,1,1,0,0,1,
+codes,0,initial,68,0,end,K22,note,K22,36bdc339,36bdc339,1,1,0,0,1,
+codes,0,initial,68,0,end,K23,note,K23,32e6d3c1,32e6d3c1,1,1,0,0,1,
+codes,0,initial,68,0,end,K24,note,K24,6dc457b2,6dc457b2,1,1,0,0,1,
+codes,0,initial,68,0,end,K25,note,K25,a312f220,a312f220,1,1,0,0,1,
+codes,0,initial,68,0,end,K26,note,K26,041e2ef1,041e2ef1,1,1,0,0,1,
+codes,0,initial,68,0,end,K27,note,K27,a5deafeb,a5deafeb,1,1,0,0,1,
+codes,0,initial,68,0,end,K28,note,K28,811b90e1,811b90e1,1,1,0,0,1,
+codes,0,initial,68,0,end,K29,note,K29,e4870c5f,e4870c5f,1,1,0,0,1,
+codes,0,initial,68,0,end,K30,note,K30,fe11d694,fe11d694,1,1,0,0,1,
+codes,0,initial,68,0,end,K31,note,K31,0b914a58,0b914a58,1,1,0,0,1,
+codes,0,initial,68,0,end,K32,note,K32,733e0acd,733e0acd,1,1,0,0,1,
+codes,0,initial,68,0,end,K33,note,K33,33f637c8,33f637c8,1,1,0,0,1,
+codes,0,initial,68,0,end,K34,note,K34,d7d756ac,d7d756ac,1,1,0,0,1,
+codes,0,initial,68,0,end,K35,note,K35,133f44ce,133f44ce,1,1,0,0,1,
+codes,0,initial,68,0,end,K36,tool,K36,c2e1f5f5,c2e1f5f5,1,1,0,0,1,
+codes,0,initial,68,0,end,K37,tool,K37,771349ce,771349ce,1,1,0,0,1,
+codes,0,initial,68,0,end,K38,tool,K38,a26fdea8,a26fdea8,1,1,0,0,1,
+codes,0,initial,68,0,end,K39,tool,K39,fc7638ac,fc7638ac,1,1,0,0,1,
+codes,0,initial,68,0,end,K40,tool,K40,8086fb9c,8086fb9c,1,1,0,0,1,
+codes,0,initial,68,0,end,K41,tool,K41,53e03f86,53e03f86,1,1,0,0,1,
+codes,0,initial,68,0,end,K42,tool,K42,a75dcbfa,a75dcbfa,1,1,0,0,1,
+codes,0,initial,68,0,end,K43,tool,K43,2192a0bf,2192a0bf,1,1,0,0,1,
+codes,0,initial,68,0,end,K44,tool,K44,70ecef92,70ecef92,1,1,0,0,1,
+codes,0,initial,68,0,end,K45,tool,K45,2dda0c01,2dda0c01,1,1,0,0,1,
+codes,0,initial,68,0,end,K46,tool,K46,0c6c9c2b,0c6c9c2b,1,1,0,0,1,
+codes,0,initial,68,0,end,K47,tool,K47,62376307,62376307,1,1,0,0,1,
+codes,0,initial,68,0,end,K48,tool,K48,e2c305af,e2c305af,1,1,0,0,1,
+codes,0,initial,68,0,end,K49,tool,K49,7af79f0a,7af79f0a,1,1,0,0,1,
+codes,0,initial,68,0,end,K50,tool,K50,569d8a36,569d8a36,1,1,0,0,1,
+dialog,72,initial,9,1,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,сундук,1,1,0,0,0,1
+dialog,72,initial,9,1,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,трапеция,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,каштановый,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,пробка,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,ясень,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,Ручной режим,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,сомбреро,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,квадрат,1,0,0,1,1,1
+dialog,72,initial,9,1,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,компас,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,пятница,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,TIFF,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,цилиндр,1,1,0,0,0,1
+dialog,72,initial,9,1,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,октябрь,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,лёд,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,очерки,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,сепия,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,графитовый,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,Малахит,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,сосновый,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,вокзал,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,верхняя,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,аккордеон,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,автобус,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,колокольчик,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,босанова,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,замиокулькас,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,бирюзовый,1,1,0,0,0,1
+dialog,72,initial,9,1,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,фейхоа,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,стриж,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,керамика,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,Тула,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,стеллаж,1,0,0,1,1,1
+dialog,72,initial,9,1,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,четверг,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,сиреневый,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,енот,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,виолончель,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,переплёт,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,базилик,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,тархун,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,маяк,1,1,0,0,0,1
+dialog,72,initial,9,1,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,чемодан,1,1,0,1,1,1
+dialog,72,initial,9,1,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,среда,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,Сундук,1,1,0,0,0,0
+dialog,72,resume,16,2,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,Трапеция,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,Каштановый,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,,0,0,1,0,0,1
+dialog,72,resume,16,2,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,Ясень,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,Ручной режим,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,Сомбреро,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадратная,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,Компас,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,Пятница,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,1,1,1
+dialog,72,resume,16,2,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,Цилиндр,1,1,0,0,0,0
+dialog,72,resume,16,2,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,Октябрь,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,1
+dialog,72,resume,16,2,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,Эссе,0,0,0,0,0,1
+dialog,72,resume,16,2,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,Сепия,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,1
+dialog,72,resume,16,2,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,Малахит,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,Сосновый,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,1
+dialog,72,resume,16,2,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,Верхняя,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,Аккордеон,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,Автобус,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,Колокольчик,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,Босанова,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,Замиокулькас,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,Бирюзовый,1,1,0,0,0,0
+dialog,72,resume,16,2,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,Фейхоа,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,Стриж,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,Керамика,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,Тула,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,Полка,0,0,0,0,0,1
+dialog,72,resume,16,2,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,Четверг,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,1
+dialog,72,resume,16,2,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,Енот,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,1
+dialog,72,resume,16,2,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,Виолончель,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,Базилик,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,Тархун,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,Маяк,1,1,0,0,0,0
+dialog,72,resume,16,2,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,Чемодан,1,1,0,0,0,1
+dialog,72,resume,16,2,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,Среда,1,1,0,0,0,1
+dialog,72,resume,23,3,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,1
+dialog,72,resume,23,3,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,,0,0,1,0,0,1
+dialog,72,resume,23,3,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,1,1,1
+dialog,72,resume,23,3,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,,0,0,1,1,1,1
+dialog,72,resume,23,3,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,1
+dialog,72,resume,23,3,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,1
+dialog,72,resume,23,3,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,1
+dialog,72,resume,23,3,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,,0,0,1,1,1,1
+dialog,72,resume,23,3,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,72,resume,23,3,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,,0,0,1,0,0,1
+dialog,72,resume,23,3,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,,0,0,1,0,0,0
+dialog,72,resume,23,3,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,1,1,1
+dialog,72,resume,30,4,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,,0,0,1,1,1,1
+dialog,72,resume,30,4,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,,0,0,1,1,1,1
+dialog,72,resume,30,4,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,72,resume,30,4,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,,0,0,1,0,0,0
+dialog,72,resume,30,4,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,Каштановый,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,Ясень,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадратная,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,Компас,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Карусель,0,0,0,0,0,0
+dialog,72,resume,37,5,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,1,1,1
+dialog,72,resume,37,5,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,,0,0,1,1,1,1
+dialog,72,resume,37,5,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,Аккордеон,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,Автобус,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,Боссанова,1,0,0,0,0,0
+dialog,72,resume,37,5,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,Фейхоа,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,Керамика,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,72,resume,37,5,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,72,resume,37,5,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,Тархун,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,72,resume,37,5,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,Чемодан,1,1,0,0,0,0
+dialog,72,resume,37,5,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,каштановый,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,ясень,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,квадратная,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,компас,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Карусель,0,0,0,0,0,0
+dialog,72,resume,44,6,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,1,1,1
+dialog,72,resume,44,6,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,1
+dialog,72,resume,44,6,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,верхняя,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,аккордеон,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,автобус,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,босанова,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,фейхоя,0,0,0,0,0,0
+dialog,72,resume,44,6,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,керамика,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,72,resume,44,6,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,72,resume,44,6,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,аккордеон,0,0,0,0,0,0
+dialog,72,resume,44,6,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,переплёт,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,тархун,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,72,resume,44,6,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,чемодан,1,1,0,0,0,0
+dialog,72,resume,44,6,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,каштановый,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,пробка,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,ясень,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,квадратная,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,компас,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Карусель,0,0,0,0,0,0
+dialog,72,resume,51,7,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,1,1,1
+dialog,72,resume,51,7,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,,0,0,1,1,1,1
+dialog,72,resume,51,7,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,сепия,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,верхняя,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,автобус,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,босса-нова,1,0,0,0,0,0
+dialog,72,resume,51,7,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,фейхоа,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,керамика,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,72,resume,51,7,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,72,resume,51,7,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,аккордеон,0,0,0,0,0,0
+dialog,72,resume,51,7,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,переплёт,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,травы,0,0,0,0,0,0
+dialog,72,resume,51,7,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,тархун,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,72,resume,51,7,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,чемодан,1,1,0,0,0,0
+dialog,72,resume,51,7,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,1,1,1
+dialog,72,resume,57,8,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,,0,0,1,1,1,1
+dialog,72,resume,57,8,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,,0,0,1,1,1,1
+dialog,72,resume,57,8,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,72,resume,57,8,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,,0,0,1,0,0,0
+dialog,72,resume,57,8,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,Каштановый,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,Ясень,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадратная,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,Компас,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Карусель,0,0,0,0,0,0
+dialog,72,resume,63,9,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,1,1,1
+dialog,72,resume,63,9,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,,0,0,1,1,1,1
+dialog,72,resume,63,9,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,Автобус,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,Босанова,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,Фейхоа,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,Керамика,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,,0,0,1,0,0,1
+dialog,72,resume,63,9,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,72,resume,63,9,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,72,resume,63,9,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,Аккордеон,0,0,0,0,0,0
+dialog,72,resume,63,9,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,Тархун,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,72,resume,63,9,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,Чемодан,1,1,0,0,0,0
+dialog,72,resume,63,9,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,0
+dialog,72,resume,68,9,end,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,каштановый,1,1,0,0,0,
+dialog,72,resume,68,9,end,Q04,work,Из чего решили сделать обшивку стенда?,пробка,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,0,0,
+dialog,72,resume,68,9,end,Q09,work,Какую форму выбрали для брошюры?,квадратная,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,компас,1,1,0,0,0,
+dialog,72,resume,68,9,end,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Карусель,0,0,0,0,0,
+dialog,72,resume,68,9,end,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,1,1,
+dialog,72,resume,68,9,end,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,,0,0,1,1,1,
+dialog,72,resume,68,9,end,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,автобус,1,1,0,0,0,
+dialog,72,resume,68,9,end,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,босанова,1,1,0,0,0,
+dialog,72,resume,68,9,end,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,фейхоя,0,0,0,0,0,
+dialog,72,resume,68,9,end,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,керамика,1,1,0,0,0,
+dialog,72,resume,68,9,end,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,,0,0,1,0,1,
+dialog,72,resume,68,9,end,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,
+dialog,72,resume,68,9,end,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,
+dialog,72,resume,68,9,end,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,переплётное дело,0,0,0,0,0,
+dialog,72,resume,68,9,end,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,тархун,1,1,0,0,0,
+dialog,72,resume,68,9,end,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,
+dialog,72,resume,68,9,end,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,чемодан,1,1,0,0,0,
+dialog,72,resume,68,9,end,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,
+dialog,128,initial,16,1,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,сундук,1,1,0,0,0,1
+dialog,128,initial,16,1,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,трапеция,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,каштановый,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,пробка,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,ясень,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,Ручной режим,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,сомбреро,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,квадратная,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,компас,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,пятница,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,TIFF,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,1
+dialog,128,initial,16,1,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,октябрь,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,лёд,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,очерки,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,сепия,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,графитовый,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,Малахит,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,сосновый,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,вокзал,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,верхняя,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,аккордеон,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,ночной автобус,0,0,0,1,1,1
+dialog,128,initial,16,1,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,колокол,0,0,0,0,0,1
+dialog,128,initial,16,1,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,босанова,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,1
+dialog,128,initial,16,1,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,1
+dialog,128,initial,16,1,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,фейхоа,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,стриж,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,керамика,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,Тула,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,стеллажи,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,четверг,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,сиреневый,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,енот,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,виолончель,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,переплёт,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,базилик,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,тархун,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,1
+dialog,128,initial,16,1,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,чемодан,1,1,0,1,1,1
+dialog,128,initial,16,1,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,среда,1,1,0,1,1,1
+dialog,128,initial,30,2,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,сундук,1,1,0,0,0,0
+dialog,128,initial,30,2,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,пробка,1,1,0,0,0,1
+dialog,128,initial,30,2,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,1,1,1
+dialog,128,initial,30,2,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,квадрат,1,0,0,0,0,1
+dialog,128,initial,30,2,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,1,1,1
+dialog,128,initial,30,2,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,128,initial,30,2,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,1
+dialog,128,initial,30,2,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,0
+dialog,128,initial,30,2,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,0
+dialog,128,initial,30,2,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,128,initial,30,2,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,0,0,1
+dialog,128,initial,30,2,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,0,0,1
+dialog,128,initial,30,2,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,128,initial,30,2,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,128,initial,30,2,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,1
+dialog,128,initial,30,2,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,128,initial,30,2,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,,0,0,1,0,0,1
+dialog,128,initial,30,2,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,1
+dialog,128,initial,44,3,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,Сундук,1,1,0,0,0,0
+dialog,128,initial,44,3,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,Пробка,1,1,0,0,0,0
+dialog,128,initial,44,3,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,1,1,1
+dialog,128,initial,44,3,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадрат,1,0,0,0,0,0
+dialog,128,initial,44,3,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,1,1,1
+dialog,128,initial,44,3,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,1
+dialog,128,initial,44,3,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,0,0,0
+dialog,128,initial,44,3,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,0,0,0
+dialog,128,initial,44,3,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,128,initial,44,3,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,128,initial,44,3,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,1
+dialog,128,initial,44,3,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,0,0,0
+dialog,128,initial,44,3,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,,0,0,1,0,0,0
+dialog,128,initial,44,3,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,сундук,1,1,0,0,0,0
+dialog,128,initial,58,4,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,пробка,1,1,0,0,0,0
+dialog,128,initial,58,4,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,1,1,1
+dialog,128,initial,58,4,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,квадрат,1,0,0,0,0,0
+dialog,128,initial,58,4,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,1,1,1
+dialog,128,initial,58,4,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,1
+dialog,128,initial,58,4,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,аккордеон,1,1,0,0,0,0
+dialog,128,initial,58,4,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,керамика,1,1,0,0,0,0
+dialog,128,initial,58,4,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,0,0,0
+dialog,128,initial,58,4,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,0,0,0
+dialog,128,initial,58,4,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,128,initial,58,4,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,128,initial,58,4,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,1
+dialog,128,initial,58,4,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,переплёт,1,1,0,0,0,0
+dialog,128,initial,58,4,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,,0,0,1,0,0,0
+dialog,128,initial,58,4,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,0
+dialog,128,initial,68,4,end,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,Чемодан,0,0,0,0,0,
+dialog,128,initial,68,4,end,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q04,work,Из чего решили сделать обшивку стенда?,пробка,Пробка,1,1,0,0,0,
+dialog,128,initial,68,4,end,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,1,1,
+dialog,128,initial,68,4,end,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадратная,1,1,0,0,0,
+dialog,128,initial,68,4,end,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,1,1,
+dialog,128,initial,68,4,end,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,
+dialog,128,initial,68,4,end,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,0,0,
+dialog,128,initial,68,4,end,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,0,1,
+dialog,128,initial,68,4,end,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,
+dialog,128,initial,68,4,end,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,
+dialog,128,initial,68,4,end,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,
+dialog,128,initial,68,4,end,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплётное дело,0,0,0,0,0,
+dialog,128,initial,68,4,end,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,,0,0,1,0,0,
+dialog,128,initial,68,4,end,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,
+dialog,192,initial,24,1,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,Сундук,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,Трапеция,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,Каштановый,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,Пробка,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,Ясень,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,Ручной режим,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,Сомбреро,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадратная,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,Компас,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,Пятница,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,TIFF,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,Цилиндр,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,Октябрь,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,Лёд,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,Очерки,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,Сепия,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,Графитовый,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,Малахит,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,Сосновый,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,Вокзал,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,Верхняя,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,Аккордеон,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,Автобус,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,Колокольчик,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,Босанова,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,Замиокулькас,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,Бирюзовый,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,Фейхоа,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,Стриж,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,Керамика,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,Тула,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,Стеллаж,1,0,0,0,1,0
+dialog,192,initial,24,1,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,Четверг,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,Сиреневый,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,Енот,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,Виолончель,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,Базилик,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,Тархун,1,1,0,1,1,1
+dialog,192,initial,24,1,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,Маяк,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,Чемодан,1,1,0,0,1,0
+dialog,192,initial,24,1,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,Среда,1,1,0,0,1,0
+dialog,192,initial,46,2,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,Сундук,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,Трапеция,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,Каштановый,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,Пробка,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,Ясень,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,Ручной режим,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,Сомбреро,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадратная,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,Компас,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,Пятница,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,TIFF,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,Цилиндрический,1,0,0,1,1,1
+dialog,192,initial,46,2,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,Октябрь,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,Лёд,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,Очерки,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,Сепия,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,Графитовый,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,Малахит,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,Сосновый,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,Вокзал,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,Верхняя,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,Аккордеон,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,Автобус,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,Колокольчик,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,Босанова,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,Замиокулькас,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,Бирюзовый,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,Фейхоа,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,Стриж,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,Керамика,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,Тула,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,Стеллажи,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,Четверг,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,Сиреневый,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,Енот,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,Виолончель,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,Базилик,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,Тархун,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,Маяк,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,Чемодан,1,1,0,1,1,1
+dialog,192,initial,46,2,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,Среда,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q04,work,Из чего решили сделать обшивку стенда?,пробка,Пробка,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,Ясень,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадратная,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,Компас,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,1,1,1
+dialog,192,initial,67,3,compressed,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,1,1,1
+dialog,192,initial,67,3,compressed,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,1,1,1
+dialog,192,initial,67,3,compressed,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,Сосновый лес,0,0,0,1,1,1
+dialog,192,initial,67,3,compressed,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,Верхняя полка,0,0,0,1,1,1
+dialog,192,initial,67,3,compressed,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,Аккордеон,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,Ночной автобус,0,0,0,1,1,1
+dialog,192,initial,67,3,compressed,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,Босанова,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,Замиокулькас,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,Фейхоа,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,Стриж,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,Керамика,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q36,casual,Из какого города был жетон из ящика?,Тула,Тула,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,Сиреневый,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,,0,0,1,1,1,1
+dialog,192,initial,67,3,compressed,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,Тархун,1,1,0,1,1,1
+dialog,192,initial,67,3,compressed,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,1
+dialog,192,initial,67,3,compressed,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,Переноска,0,0,0,0,0,1
+dialog,192,initial,67,3,compressed,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,1
+dialog,192,initial,68,3,end,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q04,work,Из чего решили сделать обшивку стенда?,пробка,Пробка,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,Ясень,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадрат,1,0,0,1,1,
+dialog,192,initial,68,3,end,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,Компас,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Карусель,0,0,0,0,0,
+dialog,192,initial,68,3,end,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,,0,0,1,1,1,
+dialog,192,initial,68,3,end,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,,0,0,1,1,1,
+dialog,192,initial,68,3,end,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,,0,0,1,1,1,
+dialog,192,initial,68,3,end,Q20,work,Какого цвета фон выбран для витрины?,графитовый,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,,0,0,1,1,1,
+dialog,192,initial,68,3,end,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,Сосна,1,0,0,1,1,
+dialog,192,initial,68,3,end,Q23,plans,Чем раньше было здание этой выставки?,вокзал,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,Верхняя,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,Аккордеон,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,Автобус,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,Босанова,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,Замиокулькас,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,Фейхоа,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,,0,0,1,1,1,
+dialog,192,initial,68,3,end,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,Керамика,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q36,casual,Из какого города был жетон из ящика?,Тула,,0,0,1,1,1,
+dialog,192,initial,68,3,end,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,Сиреневый,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,,0,0,1,1,1,
+dialog,192,initial,68,3,end,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,Базилик,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,Тархун,1,1,0,1,1,
+dialog,192,initial,68,3,end,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,,0,0,1,0,0,
+dialog,192,initial,68,3,end,Q50,work,В какой день недели должен выходить дайджест?,среда,,0,0,1,0,0,
+dialog,0,initial,8,0,start,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,Сундук,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,Трапеция,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,Каштановый,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q04,work,Из чего решили сделать обшивку стенда?,пробка,Пробка,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,Ясень,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,Ручной режим,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,Сомбреро,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадратная,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,Компас,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,Пятница,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,TIFF,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,Цилиндр,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,Октябрь,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,Лёд,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,Очерки,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,Сепия,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q20,work,Какого цвета фон выбран для витрины?,графитовый,Графитовый,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,Малахит,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,Сосновый,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q23,plans,Чем раньше было здание этой выставки?,вокзал,Вокзал,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,Верхняя,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,Аккордеон,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,Автобус,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,Колокольчик,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,Босанова,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,Замиокулькас,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,Бирюзовый,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,Фейхоа,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,Стриж,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,Керамика,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q36,casual,Из какого города был жетон из ящика?,Тула,Тула,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,Стеллажи,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,Четверг,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,Сиреневый,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,Енот,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,Виолончель,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,Базилик,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,Тархун,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,Маяк,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,Чемодан,1,1,0,0,1,
+dialog,0,initial,8,0,start,Q50,work,В какой день недели должен выходить дайджест?,среда,Среда,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q01,assistant,Какой значок ты предложил для этого слоя?,сундук,Сундук,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q02,preferences,Какой геометрической формы я хочу ножки у стола?,трапеция,Трапеция,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q03,casual,Какой сорт мёда был в купленной банке?,каштановый,Каштановый,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q04,work,Из чего решили сделать обшивку стенда?,пробка,Пробка,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q05,preferences,Какое дерево я предпочёл для стола в новую комнату?,ясень,Ясень,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q06,assistant,Какое название ты предложил для серии видео о мастерских?,Ручной режим,Ручной режим,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q07,casual,Что было у меня на голове на фото с ярмарки?,сомбреро,Сомбреро,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q08,plans,В какой город мы в итоге решили ехать в отпуск?,Выборг,Выборг,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q09,work,Какую форму выбрали для брошюры?,квадратная,Квадратная,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q10,casual,Какой навигационный прибор нашёлся в кухонном ящике?,компас,Компас,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q11,assistant,Какое кодовое слово ты дал первой версии демопроекта?,Корнет,Корнет,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q12,plans,На какой день недели записали на ремонт инструмента?,пятница,Пятница,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q13,work,В каком формате должен уйти макет витрины в типографию?,TIFF,TIFF,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q14,assistant,Какой геометрической формы горшок ты предложил для входа?,цилиндр,Цилиндр,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q15,assistant,Как ты предложил назвать демопроект про ярмарку?,Карусель,Карусель,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q16,plans,На какой месяц я записался на курс ручного ремесла?,октябрь,Октябрь,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q17,preferences,Что мне не нравится добавлять в холодные напитки?,лёд,Лёд,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q18,preferences,Какой жанр я чаще всего читаю?,очерки,Очерки,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q19,preferences,Какую цветовую тему я включаю в читалке?,сепия,Сепия,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q20,work,Какого цвета фон выбран для витрины?,графитовый,Графитовый,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q21,work,"Как называется комната, в которой готовят дайджест?",Малахит,Малахит,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q22,preferences,Какой именно лес мне нравится видеть из окна поезда?,сосновый,Сосновый,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q23,plans,Чем раньше было здание этой выставки?,вокзал,Вокзал,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q24,preferences,Какую полку я обычно выбираю в поезде?,верхняя,Верхняя,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q25,plans,Какой инструмент я собирался отвезти в ремонт?,аккордеон,Аккордеон,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q26,plans,На какой транспорт взяты билеты в отпуск?,автобус,Автобус,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q27,assistant,Звук какого предмета ты предложил для начала роликов?,колокольчик,Колокольчик,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q28,preferences,Какой музыкальный стиль я обычно включаю во время работы?,босанова,Босанова,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q29,assistant,Какое растение ты предложил для входа в мастерскую?,замиокулькас,Замиокулькас,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q30,assistant,Какой цвет ты предложил для фона таблички?,бирюзовый,Бирюзовый,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q31,casual,Какой фрукт я принёс с рынка в обед?,фейхоа,Фейхоа,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q32,casual,Какая птица залетела ко мне на балкон?,стриж,Стриж,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q33,plans,"Чему посвящена выставка, куда я собирался в субботу?",керамика,Керамика,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q34,work,Какая высота стенда согласована в сантиметрах? Число.,215,215,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q35,work,Сколько миллиметров должна занимать колонка каталога? Число.,64,64,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q36,casual,Из какого города был жетон из ящика?,Тула,Тула,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q37,plans,С какой мебели хотели начать переезд?,стеллажи,Стеллажи,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q38,plans,На какой день недели забронировали фургон для переезда?,четверг,Четверг,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q39,work,Какой шрифт утвердили для каталога?,Manrope,Manrope,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q40,casual,Какого цвета ошейник был у встреченного рыжего кота?,сиреневый,Сиреневый,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q41,assistant,Как ты предложил назвать слой со старыми вариантами?,Чердак,Чердак,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q42,casual,Какого плюшевого зверя я держал на фото?,енот,Енот,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q43,work,Сколько экземпляров брошюры планировалось? Число.,380,380,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q44,preferences,Какой музыкальный инструмент мне нравится больше остальных?,виолончель,Виолончель,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q45,plans,"Чему учат на курсе, куда я записался после ярмарки?",переплёт,Переплёт,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q46,casual,Что росло в упавшем на балконе горшке?,базилик,Базилик,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q47,preferences,Какой холодный напиток я люблю больше всего?,тархун,Тархун,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q48,assistant,Что ты предложил нарисовать на табличке к уголку для чтения?,маяк,Маяк,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q49,casual,В каком предмете улёгся рыжий кот?,чемодан,Чемодан,1,1,0,0,1,
+dialog,0,initial,68,0,end,Q50,work,В какой день недели должен выходить дайджест?,среда,Среда,1,1,0,0,1,

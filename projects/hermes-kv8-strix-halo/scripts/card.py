@@ -24,7 +24,7 @@ def number(n):
 
 
 text(.067, .943, "HERMES    /    ЛОКАЛЬНЫЕ МОДЕЛИ", 13, violet, True)
-text(.933, .943, "16.12.2026", 13, grey, False, "right")
+text(.933, .943, "16.12.2026    /    @pleasurequant", 13, grey, False, "right")
 text(.064, .864, "Когда сжимать историю?", 36, white, True)
 text(.067, .800, "Qwen4-35B-A3B  ·  HT4  ·  KV8  ·  MTP  ·  AMD Strix Halo", 16, grey)
 text(.065, .702, "72k → 128k", 36, green, True)

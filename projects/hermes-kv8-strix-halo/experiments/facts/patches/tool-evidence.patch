@@ -1,0 +1,261 @@
+diff --git a/agent/context_compressor.py b/agent/context_compressor.py
+--- a/agent/context_compressor.py
++++ b/agent/context_compressor.py
+@@ -3498,6 +3498,9 @@
+         Raises RuntimeError for empty content or a length-truncated (PARTIAL) summary so the failure
+         routes through main-model fallback + cooldown instead of wiping the compacted turns."""
+         # call_llm writes the route it actually selected; never pre-resolve a second, stale pair.
++        from agent.context_compressor_tool_evidence import add_summary_tool_evidence
++
++        messages = add_summary_tool_evidence(messages, self._render_tool_args_for_summary)
+         _aux_route: dict[str, str] = {}
+         call_kwargs: dict[str, Any] = {
+             "task": "compression",
+@@ -5057,6 +5060,11 @@
+         # Unpruned copy for no-op/abort returns (history stays lossless) and finalize; head/tail are
+         # assembled and measured from the pruned copy (#61932).
+         canonical_messages = self._drop_blank_echoes(messages)
++        from agent.context_compressor_tool_evidence import (
++            add_retained_tool_evidence, extract_tool_evidence, tool_evidence_enabled, tool_evidence_scope,
++        )
++
++        tool_evidence = extract_tool_evidence(canonical_messages) if tool_evidence_enabled() else ()
+         # Phases 1-2: prune (cheap, no LLM call), drop blank echoes, determine boundaries on the pruned
+         # copy so a pressure-demoted tail can compress (#61932)
+         messages, pruned_count, compress_start, compress_end = self._plan_compaction_window(messages)
+@@ -5117,9 +5125,10 @@
+             # The pass ran this window through _generate_summary; adopt its result as an inline call would.
+             summary = self._adopt_prepared_summary(prepared)
+         elif not feasibility_skip:
+-            summary = self._summarize_window(
+-                messages, turns_to_summarize, scan, focus_topic, memory_context, bypass_cooldown,
+-            )
++            with tool_evidence_scope(tool_evidence):
++                summary = self._summarize_window(
++                    messages, turns_to_summarize, scan, focus_topic, memory_context, bypass_cooldown,
++                )
+             if not summary and self._abort_on_summary_failure(
+                 telemetry, compress_end - compress_start, scan.previous_summary_before,
+             ):
+@@ -5131,6 +5140,7 @@
+         # Phase 4: the summary exists, so archive what the compaction drops or shortens, then assemble.
+         messages, pruned_count = self._commit_window(canonical_messages, plan, pruned_count, compress_start, compress_end)
+         compressed = self._assemble_with_archive_list(messages, compress_start, compress_end, scan, summary)
++        compressed = add_retained_tool_evidence(compressed, tool_evidence, self._render_tool_args_for_summary)
+         return self._finalize_compressed(compressed, canonical_messages, n_messages, spare_pending_images, pruned_count)
+ 
+     def _assemble_compressed(
+diff --git a/agent/context_compressor_tool_evidence.py b/agent/context_compressor_tool_evidence.py
+new file mode 100644
+--- /dev/null
++++ b/agent/context_compressor_tool_evidence.py
+@@ -0,0 +1,209 @@
++"""Bounded historical tool evidence with original tool-call provenance."""
++from collections import defaultdict
++from contextlib import contextmanager
++from contextvars import ContextVar
++from dataclasses import dataclass
++import json
++import os
++from pathlib import Path
++import re
++
++from agent.context_compressor import _redact_compaction_text
++
++_FILE = re.compile(r"(?<![\w.])[\w./-]+\.(?:csv|parquet|xlsx|tsv|jsonl?|sql|zip)\b", re.I)
++_AMOUNT = re.compile(r"\b\d[\d., ]{0,14}\s*(?:млн|миллион\w*|тыс\.?\s*(?:₽|руб)|million)\b", re.I)
++_TOLERANCE = re.compile(r"(?:±|\+/-)\s*\d+(?:[.,]\d+)?\s*%")
++_WINDOW = re.compile(r"(?:(?:топ|top)[-– ]?\d+|отдельн\w*\s+час\w*).{0,140}(?:окн\w*|window)|(?:окн\w*|window).{0,140}(?:(?:топ|top)[-– ]?\d+|отдельн\w*\s+час\w*)", re.I)
++_DIGEST = re.compile(r"\b(?:sha[- ]?(?:256|512)|md5|blake3)\b", re.I)
++_REPLAY = re.compile(r"\b(?:репрогон\w*|перепрогон\w*|пересобра\w*|replay|rerun)\b", re.I)
++_OUTPUT_KEYS = ("output", "stdout", "content", "result", "text")
++_BUDGET = 3200
++_MAX_LINE = 350
++_MAX_PER_KIND = 2
++_MAX_TOOL_CHARS = 180_000
++_EVIDENCE_MARKER = "\n\n[Historical tool evidence]\n"
++_ACTIVE_EVIDENCE = ContextVar("compression_tool_evidence", default=())
++
++
++def tool_evidence_enabled():
++    selected = os.environ.get("HERMES_COMPRESSION_TOOL_EVIDENCE_PROFILE")
++    if not selected:
++        return False
++    from hermes_constants import get_hermes_home
++
++    return get_hermes_home().resolve() == Path(selected).resolve()
++
++
++@contextmanager
++def tool_evidence_scope(evidence):
++    token = _ACTIVE_EVIDENCE.set(evidence)
++    try:
++        yield
++    finally:
++        _ACTIVE_EVIDENCE.reset(token)
++
++
++def add_summary_tool_evidence(messages, render_args):
++    evidence = _ACTIVE_EVIDENCE.get()
++    if not evidence:
++        return messages
++    return attach_evidence(messages, evidence, render_args, len(messages) - 1)
++
++
++def add_retained_tool_evidence(messages, evidence, render_args):
++    if not evidence:
++        return messages
++    # Leave the latest user exchange at the end and avoid splitting active tool-call groups.
++    last_user = max((i for i,row in enumerate(messages) if row.get("role")=="user"),default=len(messages))
++    return attach_evidence(messages, evidence, render_args, last_user)
++
++
++
++@dataclass(frozen=True)
++class Evidence:
++    index: int
++    call: dict
++    lines: tuple[str, ...]
++
++
++def tool_text(content):
++    """Read human-facing output fields and existing evidence capsules."""
++    if not isinstance(content, str):
++        return ""
++    if _EVIDENCE_MARKER in content:
++        head, capsule = content.split(_EVIDENCE_MARKER, 1)
++        return tool_text(head) + "\n" + tool_text(capsule)
++    try:
++        value = json.loads(content)
++    except (ValueError, TypeError):
++        return content
++    if isinstance(value, dict):
++        parts = [value[key] for key in _OUTPUT_KEYS if isinstance(value.get(key), str)]
++        if value.get("kind") == "historical_tool_evidence":
++            parts.extend(line for line in value.get("excerpts", ()) if isinstance(line, str))
++        return "\n".join(dict.fromkeys(parts))
++    return value if isinstance(value, str) else ""
++
++
++def extract_tool_evidence(messages):
++    """Select bounded factual fragments from paired, historical tool responses."""
++    calls = {}
++    candidates = defaultdict(list)
++    for index, message in enumerate(messages):
++        if message.get("role") == "assistant":
++            for call in message.get("tool_calls") or ():
++                if isinstance(call, dict) and call.get("id") and (call.get("function") or {}).get("name"):
++                    calls[call["id"]] = call
++            continue
++        if message.get("role") != "tool" or message.get("tool_call_id") not in calls:
++            continue
++        call = calls[message["tool_call_id"]]
++        text = _redact_compaction_text(tool_text(message.get("content")))
++        if len(text) > _MAX_TOOL_CHARS:
++            half = _MAX_TOOL_CHARS // 2
++            text = text[:half] + "\n" + text[-half:]
++        for raw in text.splitlines():
++            line = " ".join(raw.split()).strip(" |")
++            if not line:
++                continue
++            files = list(_FILE.finditer(line))
++            tabular = sum(m.group().casefold().endswith((".csv",".parquet",".xlsx",".tsv")) for m in files)
++            file_context = bool(re.search(r"артефакт|artifact|исходн|входн|выходн|input|output|dataset",line,re.I))
++            amount = _AMOUNT.search(line)
++            tolerance = _TOLERANCE.search(line)
++            window = _WINDOW.search(line)
++            digests = list(_DIGEST.finditer(line))
++            replay = _REPLAY.search(line)
++            hits = (
++                ("files", files[0] if files else None, min(tabular,3)*8 + min(len(files),3) + 10*file_context),
++                ("amount", amount, 5*bool(tolerance) + 2*("₽" in line) + int(len(line)>50)),
++                ("tolerance", tolerance, 5*bool(amount) + int(len(line)>50)),
++                ("window", window, 5*bool(re.search(r"\bне\s+непрерыв",line,re.I)) + int(len(line)>50)),
++                ("digest", digests[0] if digests else None,
++                 min(len(digests),3)*3 + 4*bool(re.search(r"сравн|совпа|провер",line,re.I))),
++                ("replay", replay, 5*bool(re.search(r"нужен|скача|собер|незаверш|выполн|подтверж",line,re.I))),
++            )
++            for category, match, score in hits:
++                if not match:
++                    continue
++                start = min(max(0,match.start() - 115),max(0,len(line) - _MAX_LINE))
++                end = start + _MAX_LINE
++                excerpt = ("…" if start else "") + line[start:end] + ("…" if end < len(line) else "")
++                candidates[category].append((score,index,excerpt,call))
++
++    selected = defaultdict(list)
++    seen = set()
++    budget = _BUDGET
++    for category in ("files","tolerance","amount","window","digest","replay"):
++        distinct = set()
++        for _,index,fragment,call in sorted(candidates[category],key=lambda item:(item[0],item[1]),reverse=True):
++            if fragment in distinct:
++                continue
++            distinct.add(fragment)
++            spend = len(fragment) + 100
++            if fragment not in seen and spend <= budget:
++                seen.add(fragment)
++                selected[index].append((fragment,call))
++                budget -= spend
++            if len(distinct) >= _MAX_PER_KIND:
++                break
++    return tuple(
++        Evidence(index, entries[0][1], tuple(fragment for fragment,_ in entries))
++        for index,entries in sorted(selected.items())
++    )
++
++
++def attach_evidence(messages, evidence, render_args, insert_before):
++    """Keep provenance by preserving matched assistant-call/tool-result pairs."""
++    output = list(messages)
++    present = {row.get("tool_call_id"): i for i,row in enumerate(messages) if row.get("role") == "tool"}
++    present_calls = {call.get("id")
++                     for row in messages if row.get("role") == "assistant"
++                     for call in row.get("tool_calls") or () if isinstance(call,dict)}
++    added = []
++    for item in evidence:
++        call = item.call
++        cid = call["id"]
++        payload = json.dumps({
++            "kind":"historical_tool_evidence",
++            "source_message":item.index + 1,
++            "excerpts":item.lines,
++        },ensure_ascii=False)
++        if cid in present:
++            idx = present[cid]
++            original = output[idx]
++            original_text = original.get("content") or ""
++            if isinstance(original_text,str) and not all(line in tool_text(original_text) for line in item.lines):
++                core, _, prior = original_text.partition(_EVIDENCE_MARKER)
++                try:
++                    old = json.loads(prior).get("excerpts", []) if prior else []
++                except (ValueError, AttributeError):
++                    old = []
++                retained = list(dict.fromkeys([*item.lines,*[line for line in old if isinstance(line,str)]]))
++                while sum(map(len,retained)) > _BUDGET:
++                    retained.pop()
++                capsule = json.dumps({
++                    "kind":"historical_tool_evidence",
++                    "source_message":item.index + 1,
++                    "excerpts":retained,
++                },ensure_ascii=False)
++                output[idx] = {**original,"content":core+_EVIDENCE_MARKER+capsule}
++            continue
++        if cid in present_calls:
++            continue
++        function = call["function"]
++        args = render_args(function.get("arguments") if isinstance(function.get("arguments"),str) else "")
++        if len(args) > 512:
++            args = json.dumps({"archived_arguments_omitted": True})
++        try:
++            if not isinstance(json.loads(args), dict):
++                raise ValueError
++        except (ValueError,TypeError):
++            args = json.dumps({"archived_arguments":args},ensure_ascii=False)
++        added.extend((
++            {"role":"assistant","content":None,"tool_calls":[
++                {"id":cid,"type":"function","function":{"name":function["name"],"arguments":args}},
++            ]},
++            {"role":"tool","tool_call_id":cid,"content":payload},
++        ))
++    return [*output[:insert_before],*added,*output[insert_before:]]

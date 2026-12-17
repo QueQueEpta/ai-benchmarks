@@ -1,0 +1,4 @@
+﻿series,level_k,attempt,cycle,page,before,rows_in,rows_out,method,failure,finish,summary_in,summary_out,reasoning,compression_s
+codes,72,initial,6,41,73913,37,37,none,summary_truncated_failure,length,27385,8192,0,59.231
+codes,72,resume,6,41,73913,37,37,none,summary_truncated_failure,length,27385,8192,0,63.093
+dialog,72,initial,2,16,79022,43,43,none,summary_truncated_failure,length,29630,8192,0,61.284

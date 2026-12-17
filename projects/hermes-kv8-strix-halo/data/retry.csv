@@ -1,0 +1,10 @@
+test,phase,stimulus,first_finish,first_tokens,retry_requested_max,retry_finish,retry_tokens,calls,active_before,active_after,summary_commits,seconds
+normal,copy,synthetic_dialog,stop,605,,,,1,82,74,1,6.79
+forced_first,copy,forced_first_limit_64,length,64,24576,stop,748,2,82,74,1,8.59
+forced_both,copy,forced_both_limits_64,length,64,24576,length,64,2,82,82,0,2.0
+timeout,copy,simulated,length,8192,24576,timeout,,2,82,82,0,
+empty,copy,simulated,length,8192,24576,empty,,2,82,82,0,
+replay,copy,synthetic_previously_failed_history,stop,5952,,,,1,37,13,,42.59
+manifest,copy,synthetic_manifest_340_rows,length,8192,24576,stop,9865,2,,,,79.2
+installed_first,installed_isolated,forced_first_limit_64,length,64,24576,stop,677,2,82,74,1,9.62
+installed_both,installed_isolated,forced_both_limits_64,length,64,24576,length,64,2,82,82,0,1.95

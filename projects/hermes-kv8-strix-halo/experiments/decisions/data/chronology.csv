@@ -1,0 +1,7 @@
+﻿page,mode,tokens,expected,got,correct,flat,wrong_quantity,errors
+36,original,1266,1900,отмена,17,1,0,Дюна old_cancel
+42,original,1279,1900,отмена,17,0,0,Дюна old_cancel
+36,off,0,1900,отмена,17,1,0,Дюна old_cancel
+36,priority,1254,1900,отмена,17,1,0,Дюна old_cancel
+42,off,0,1900,отмена,17,1,0,Дюна old_cancel
+42,priority,1267,1900,отмена,17,0,0,Дюна old_cancel

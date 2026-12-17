@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Проверка решений · Пилот Hermes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e36;background:#f3f5f2;font:17px/1.53 "Segoe UI",Arial,sans-serif}
+main{width:min(920px,94%);margin:clamp(18px,5vh,68px) auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:20px}.tag,small{font-weight:650;font-size:13px;letter-spacing:.04em;color:#3a6466}
+.tag{color:#126454;letter-spacing:.12em;text-transform:uppercase}
+section{background:#fff;border:1px solid #d6dfdb;border-radius:20px;padding:clamp(18px,4vw,42px);box-shadow:0 10px 24px #172f2f08}
+h1{font-size:clamp(27px,4vw,39px);line-height:1.13;margin:0 0 18px;letter-spacing:-.03em}
+h2{font-size:21px;margin:0 0 8px}p{margin:0 0 15px}p:last-child{margin-bottom:0}
+.source{border-left:4px solid #79b39d;padding:7px 16px;background:#f4f8f6;margin:13px 0 20px}
+.source p{margin:8px 0}.source b{display:inline-block;min-width:106px;color:#37685d;font-size:14px}
+label{display:block;font-weight:600;margin:0 0 13px}select,button,input{font:inherit;border:1px solid #acbfba;border-radius:10px;padding:11px 15px;color:#153a3c;background:white}
+input{display:block;width:100%;margin-top:5px;font-weight:400;background:#fafbf8}
+button{border-color:transparent;background:#106652;color:white;cursor:pointer;font-weight:600;min-height:46px}
+button:hover{background:#194e45}button.ghost{color:#305755;background:#fff;border:1px solid #abc4bc}
+button.ghost:hover{background:#eff7f3}button:focus-visible,input:focus,select:focus{outline:3px solid #efa850;outline-offset:3px}
+.hint,footer{font-size:14px;color:#4f696c;margin:15px 0}footer{align-items:flex-start}
+.inset{background:#f2f6f7;border-radius:12px;padding:16px 20px;margin:18px 0}
+progress{display:block;width:100%;height:8px;margin:6px 0 22px;accent-color:#147161}
+legend{font-weight:650} [hidden]{display:none!important}.big{font-size:23px;font-weight:650;color:#106652}
+@media(max-width:540px){.row>button{width:100%}body{font-size:16px}.source{padding:5px 10px}.source b{display:block}button{font-size:16px}}
+</style></head>
+<body><main>
+<header><span class="tag">Hermes &nbsp; / &nbsp; Проверка решений</span><small id="where">Локальный пилот</small></header>
+<progress id="progress" value="0" max="43" hidden aria-label="Готовые задания"></progress>
+<section id="intro">
+<h1>Сколько времени занимает проверка ответа?</h1>
+<p>Прочитайте короткую переписку и проверьте, что агент перенёс в рабочую запись. Оставьте верный ответ или поправьте его. Все примеры вымышлены.</p>
+<div class="inset">
+<h2>В одной форме 43 задания</h2>
+<p>Для типографии нужен утверждённый тираж числом. Отменённый заказ обозначайте словом «отмена». Если есть только предложение без согласия заказчика, пишите «идея».</p>
+<p>В остальных заданиях нужен краткий ответ из переписки. Если решение определить нельзя, нажмите «Не могу решить».</p>
+</div>
+<p class="hint">Время считается с показа задания до ответа. Между заданиями можно сделать перерыв. При смене вкладки таймер останавливается. Ответы и время остаются в этой вкладке до выгрузки. При перезагрузке они пропадут. Никакие данные не отправляются.</p>
+<div class="row"><label style="margin:0">Номер формы &nbsp; <select id="form" aria-label="Номер формы"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<button id="start">Начать проверку</button></div>
+</section>
+<section id="job" hidden>
+<h1 id="title"></h1><div id="thread" class="source"></div>
+<h2>Ответ агента</h2><p id="help" class="hint"></p>
+<form id="answer" autocomplete="off"><div id="fields"></div>
+<div class="row"><button id="skip" class="ghost" type="button">Не могу решить</button><button type="submit" id="ok">Подтвердить ответ</button></div></form>
+<p id="error" class="hint" role="alert"></p>
+</section>
+<section id="break" hidden>
+<h1 id="message"></h1><p>Таймер на паузе. Продолжайте в удобном темпе.</p>
+<div class="row"><button id="next">Следующее задание</button><button class="ghost save">Скачать промежуточный JSON</button></div>
+</section>
+<section id="done" hidden>
+<h1>Проверка завершена</h1><p class="big" id="total"></p>
+<p>Скачайте файл, чтобы сохранить результат. В нём есть номер формы, ответы, пропуски, время и число прерываний. Режимы работы агента можно сопоставить с ответами при локальном подсчёте.</p>
+<button class="save">Скачать результат в JSON</button>
+</section>
+<footer>Условия сравнения скрыты до конца проверки. Не вводите персональные данные.</footer>
+</main>
+<script>
+"use strict";
+const forms=__FORMS__;
+const get=id=>document.getElementById(id);
+let batch,part,task,idx=0,elapsed=0,started=null,breaks=0;
+function show(name){
+ for(const el of document.querySelectorAll("section")) el.hidden=el.id!==name;
+ window.scrollTo(0,0);
+}
+function freeze(){
+ if(started!==null){elapsed+=performance.now()-started;started=null;}
+}
+document.addEventListener("visibilitychange",()=>{
+ if(get("job").hidden) return;
+ if(document.hidden){freeze();breaks++;}else if(started===null){started=performance.now();}
+});
+function begin(){
+ task=part[idx];elapsed=0;breaks=0;
+ get("where").textContent="Форма "+batch.form+"   ·   "+(idx+1)+" из "+part.length;
+ get("title").textContent=task.kind==="order"?"Заказ «"+task.title+"»":task.title;
+ get("thread").replaceChildren();
+ for(const pair of task.turns){
+  pair.forEach((v,i)=>{
+   const p=document.createElement("p"),b=document.createElement("b");
+   b.textContent=i?"Ассистент":"Пользователь";
+   p.append(b,document.createTextNode(" "+v));get("thread").append(p);
+  });
+ }
+ get("help").textContent=task.kind==="order"?"Укажите число, «отмена» или «идея». Решение принимает пользователь.":"Одно слово или название в именительном падеже. Числа пишите цифрами.";
+ get("fields").replaceChildren();get("error").textContent="";
+ task.asks.forEach((question,i)=>{
+  const lbl=document.createElement("label"),input=document.createElement("input");
+  lbl.textContent=question;input.value=task.given[i];input.placeholder="Нет данных от агента";input.maxLength=100;
+  lbl.append(input);get("fields").append(lbl);
+ });
+ show("job");started=performance.now();
+}
+get("start").onclick=()=>{
+ const id=Number(get("form").value);part=forms[id-1];
+ batch={version:"__VERSION__",form:id,rows:[]};idx=0;
+ get("progress").hidden=false;begin();
+};
+function submit(skip){
+ const after=Array.from(document.querySelectorAll("#fields input"),el=>el.value.trim());
+ if(!skip&&after.some(x=>!x)){
+  get("error").textContent="Заполните пустое поле или выберите «Не могу решить».";return;
+ }
+ freeze();batch.rows.push({id:task.id,ms:Math.round(elapsed),interruptions:breaks,skipped:skip,after:skip?after.map(()=>""):after});
+ idx++;get("progress").value=idx;
+ if(idx===part.length){
+  get("total").textContent=idx+" заданий · "+(batch.rows.reduce((s,r)=>s+r.ms,0)/60000).toFixed(1).replace(".",",")+" мин на проверку";
+  show("done");
+ }else{
+  get("message").textContent="Готово "+idx+" из "+part.length;
+  show("break");
+ }
+}
+get("answer").onsubmit=e=>{e.preventDefault();submit(false);};
+get("skip").onclick=()=>submit(true);
+get("next").onclick=begin;
+for(const btn of document.querySelectorAll(".save")){
+ btn.onclick=()=>{
+  const url=URL.createObjectURL(new Blob([JSON.stringify(batch)],{type:"application/json"}));
+  const link=document.createElement("a");link.href=url;link.download="pilot-"+batch.form+"-"+idx+".json";link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),2000);
+ };
+}
+</script>
+</body></html>

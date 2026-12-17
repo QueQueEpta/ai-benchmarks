@@ -4,7 +4,7 @@
 
 | Проект | Что измерял | Материалы |
 |---|---|---|
-| **Память Hermes на Qwen4 с KV8** | Поиск фактов на входах до 224k, вызовы инструментов и последовательное сжатие одного журнала при порогах 72k, 128k и 192k | [Отчёт, данные и скрипты](projects/hermes-kv8-strix-halo/) |
+| **Память Hermes на Qwen4 с KV8** | Пороги 72k, 128k и 192k, память без команды «запомни», автоматические цитаты, реестр решений и повтор после обрыва | [Отчёт, данные и скрипты](projects/hermes-kv8-strix-halo/) |
 | **Три локальные модели на AMD Strix Halo** | Qwen3.8 Flash-Next, Qwen4 35B-A3B и GigaChat4 37B-A4B через API и Hermes | [Отчёт, графики и данные](projects/strix-halo-models/) |
 
 [![Три конфигурации на одном и том же длинном входе](projects/strix-halo-models/charts/long-input.png)](https://t.me/pleasurequant)

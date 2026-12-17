@@ -1,0 +1,134 @@
+diff --git a/agent/context_compressor_sampling.py b/agent/context_compressor_sampling.py
+--- a/agent/context_compressor_sampling.py
++++ b/agent/context_compressor_sampling.py
+@@ -49,6 +49,24 @@
+ 
+     @classmethod
+     def _sample_summary_records(
++        cls, records: Sequence[str], slices_out: Optional[list] = None,
++    ) -> tuple[str, dict[str, int]]:
++        """Sample with priority excerpts in the profile enabled by the gateway unit."""
++        import os
++
++        selected_home = os.environ.get("HERMES_PRIORITY_COMPRESSION_PROFILE")
++        if selected_home:
++            from pathlib import Path
++            from hermes_constants import get_hermes_home
++
++            if get_hermes_home().resolve() == Path(selected_home).resolve():
++                from agent.context_compressor_priority_sampling import sample_priority_records
++
++                return sample_priority_records(cls, records, slices_out)
++        return cls._sample_regular_summary_records(records, slices_out)
++
++    @classmethod
++    def _sample_regular_summary_records(
+         cls, records: Sequence[str], slices_out: Optional[list] = None,
+     ) -> tuple[str, dict[str, int]]:
+         """Sample complete serialized records while retaining the character bound.
+diff --git a/agent/context_compressor_priority_sampling.py b/agent/context_compressor_priority_sampling.py
+new file mode 100644
+--- /dev/null
++++ b/agent/context_compressor_priority_sampling.py
+@@ -0,0 +1,101 @@
++"""Profile-local extension of Hermes' bounded, role-typed sampling."""
++import re
++
++from agent.context_compressor_sampling import SummaryInputSamplingMixin
++
++_USER = "[USER]: "
++_GAP = "...[records {first:,}-{last:,}: {elided:,} chars elided — recover via session_search]..."
++_PRIORITY_LINE = re.compile(
++    r"^(?:authoritative\s+decision|(?:key|final|approved|binding|current|selected|mandatory|hard)\s+"
++    r"(?:decision|requirement|restriction|constraint|deadline|artifact|version|rule)|"
++    r"decisions?|requirements?|restrictions?|constraints?|blockers?|next\s+(?:step|action)|"
++    r"acceptance\s+(?:criteria|threshold|condition)|deadline|do\s+not|never|must\s+not|"
++    r"решени[ея]|ограничени[ея]|требовани[ея]|запрещено|нельзя|важно|"
++    r"блокер|следующий\s+шаг|критери[йи]\s+приёмки|срок)\b",
++    re.IGNORECASE,
++)
++
++
++def user_priority_excerpt(record):
++    if not record.startswith(_USER):
++        return None
++    lines = []
++    for line in record.removeprefix(_USER).splitlines():
++        # Recognize labels under Markdown without altering the source wording.
++        heading = re.sub(r"^(?:[-*#>]\s*|\d+\.\s+)+", "", line.strip()).lstrip("*_")
++        if _PRIORITY_LINE.match(heading) and len(line) <= 640:
++            lines.append(line)
++    return _USER + "\n".join(lines) if lines else None
++
++
++def sample_priority_records(cls, records, slices_out=None):
++    cap = cls._SUMMARY_INPUT_MAX_CHARS
++    input_chars = sum(map(len, records))
++    if input_chars + 2 * max(0, len(records) - 1) <= cap:
++        return cls._sample_regular_summary_records(records, slices_out)
++
++    # Reserve a bounded share for source excerpts before the normal even sampler runs.
++    # Each insertion can split one gap, so reserve space for its additional marker.
++    marker_margin = len(_GAP.format(first=len(records), last=len(records), elided=input_chars)) + 8
++    allowance = cap // 8
++    reserved = marker_margin
++    priority = {}
++    for index in reversed(range(len(records))):
++        excerpt = user_priority_excerpt(records[index])
++        if not excerpt:
++            continue
++        cost = len(excerpt) + marker_margin
++        if reserved + cost <= allowance:
++            priority[index] = excerpt
++            reserved += cost
++    if not priority:
++        return cls._sample_regular_summary_records(records, slices_out)
++
++    # Reuse the stock algorithm with a lower limit. The limit belongs to this invocation.
++    BackgroundSampler = type(
++        "BackgroundSampler", (SummaryInputSamplingMixin,),
++        {"_SUMMARY_INPUT_MAX_CHARS": cap - reserved, "_SAMPLED_INPUT_SLICES": cls._SAMPLED_INPUT_SLICES},
++    )
++    base_slices = []
++    BackgroundSampler._sample_regular_summary_records(records, base_slices)
++    display = {
++        start + offset: record
++        for start, run in base_slices
++        for offset, record in enumerate(run)
++    }
++    for index, excerpt in priority.items():
++        present = display.get(index, "")
++        if not all(line in present for line in excerpt.removeprefix(_USER).splitlines()):
++            display[index] = excerpt
++
++    # Preserve source order and indices so Hermes keeps the original message roles.
++    runs = []
++    for index, record in sorted(display.items()):
++        if runs and runs[-1][0] + len(runs[-1][1]) == index:
++            runs[-1][1].append(record)
++        else:
++            runs.append((index, [record]))
++
++    parts = []
++    cursor = 0
++    for start, run in [*runs, (len(records), [])]:
++        if start > cursor:
++            elided = sum(len(record) for record in records[cursor:start])
++            parts.append(_GAP.format(first=cursor + 1, last=start, elided=elided))
++        parts.extend(run)
++        cursor = start + len(run)
++    rendered = "\n\n".join(parts)
++    if len(rendered) > cap:
++        return cls._sample_regular_summary_records(records, slices_out)
++
++    if slices_out is not None:
++        slices_out.extend(runs)
++    sampled_chars = sum(map(len, display.values()))
++    return rendered, {
++        "input_chars": input_chars,
++        "sampled_chars": sampled_chars,
++        "omitted_chars": input_chars - sampled_chars,
++        "record_count": len(records),
++        "sampled_record_count": len(display),
++        "elided_record_count": len(records) - len(display),
++    }

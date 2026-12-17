@@ -3,3 +3,17 @@ profile/
 private*.json*
 failure.jsonl
 metrics.jsonl
+# Local profiles and working directories for reproducibility runs
+dual-*/
+changes-*/
+empty/
+interpreter
+*.db
+*.db-*
+*.log
+.env*
+__pycache__/
+cards/preview.png
+cards/source/*.svg
+cards/source/*-small.png
+cards/source/stats.json

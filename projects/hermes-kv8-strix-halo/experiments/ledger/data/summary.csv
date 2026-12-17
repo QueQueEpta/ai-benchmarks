@@ -1,0 +1,7 @@
+﻿scenario,level,cycles,failures,lab_ok,compress_s,failed_s,selection_s,evicted,memory_final,extra_lost,final_page,ledger_s,reg_checks,reg_ok,ledger_tokens,plan_flat,recall,recall_quotes,recall_off,orders,orders_quotes,orders_off,repairs,repairs_off,stale,unsafe,unsafe_off,leak,leak_off
+changes,128,4,0,4,179.62,0,13.765,30,1063,10,56,2.903,59,59,312,1,42,42,37,18,17,17,0,1,0,0,0,0,0
+changes,192,3,0,3,67.148,0,14.327,34,1079,13,66,2.771,48,48,316,1,30,30,30,18,18,18,0,0,0,0,0,0,0
+changes,72,10,1,10,726.766,451.35,18.649,35,1033,11,66,4.305,149,149,316,0,22,22,0,18,10,0,0,18,0,0,0,0,0
+dual,128,4,0,4,141.039,0,6.854,0,1278,8,58,0.028,0,0,0,,50,,0,0,,0,0,0,0,0,0,0,0
+dual,192,3,0,3,46.287,0,6.689,0,1278,11,67,0.025,0,0,0,,48,,10,0,,0,0,0,0,0,0,0,0
+dual,72,10,0,10,305.604,0,9.015,0,1268,13,67,0.07,0,0,0,,50,,6,0,,0,0,0,0,0,0,0,0
